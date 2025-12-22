@@ -1,0 +1,224 @@
+These will help refine the architecture moving forward:
+Gameplay & Scale
+1. How large do you expect the world size to get (number of tiles)?
+Answer: let's assume we want to model an Earth-sized planet. Allotting 1 square meter per tile, and allowing for the surface area of the Earth as 5.1e14 meters squared, there would be 5.1e14 tiles for the world. However, this would certainly be modeled as a sparse array. Most of it would be empty and thus no tiles assigned for those areas. Also, we could have a paged hierarchy of areas where each page was a much smaller unit, say 1 or 100 km^2 for example, and only reference an area when there was activity in it that we needed to model. But to start, we could keep it simple and define a map of 100 x 100 tiles, i.e., 10,000 tiles?
+
+
+2. How many simultaneous players per campaign?
+Answer: to begin, there would be one player, myself. But once we enable multiple simultaneous players, going from 2 to N, for a reasonably small N would be simple to implement. For load planning we could say there would be less than 10 simultaneous players.
+
+3. Will campaigns be persistent or session-based?
+Answer: persistent. If multiple people are participating in a campaign, ideally, they would all need to be present for the next gaming session. In the meantime, that campaign's state would be saved. It should be possible for the Dungeon Master to temporarily assign characters to a player, so they could take over those characters in the absence of the player owner of those characters. A campaign could be designed to be completely playable in a single session of some predetermined duration. But that would be more of a campaign creation issue. I envision always being able to save a campaign in progress.
+
+AI Scope
+4. Should NPCs be autonomous even when humans aren't playing?
+Answer: Initially, a human player is required to progress the campaign, and NPCs are just part of the gameplay scenery. As the game evolves and becomes more sophisticated and expansive, the "world" may be allowed to evolve on its own without human involvement. In that case, the NPCs would be fully autonomous. But assume they are not autonomous in the early versions of the game.
+
+5. Do you want emergent behavior or strictly rule-based decisions for early versions?
+Answer:
+Early versions would be strictly rule-based. NPCs won't have the benefit of AI to make them "interesting," so they will respond in simple and predictable ways. A monster will try to attack some combination of the closest or weakest or largest threat to it, etc. NPCs that serve to further the narrative have pre-programmed responses or speeches, etc.
+
+3D Ambitions
+6. Do you plan full 3D movement, or is 3D mainly aesthetic?
+Answer: while the gameplay remains strictly turn-based, the 3D graphics would be mostly for aesthetics. But the camera should be free to move to observe a scene from multiple angles, heights, etc. Eventually I would like to evolve behaviors for the characters, such as an axe-swing, or firing an arrow, or a wizard casting a spell. But these would just be animations in response to what the player has chosen as an action for that round. I'm envisioning small 3D animations that make the gameplay more interesting but aren't required. Think of the 3D Chess game that R2-D2 played against Chewbacca on the Millennium Falcon. When a piece was captured there was an animation of a piece jumping to a square, lifting the attacked piece, and slamming it to the ground. Then the captured piece was removed.
+
+7. Are models voxel-like (Minecraft) or polygonal?
+Answer: Since I plan the animations to be simple visualizations of the character actions, they are all canned and pre-animated, like playing an animated gif, but in 3D. Since they are simple, I would like the models to have nice detail if possible. Especially when they are static and just standing there. This would allow very high-fidelity rendering of characters. Perhaps they move slightly to give them some life.... eyes blinking, chest heaving from breathing, etc. So eventually I think they would be polygonal. But the first version of 3D could certainly be low res and blocky.
+
+Deployment
+8. Do you prefer maintaining your own servers, or cloud/serverless?
+Answer: I'll probably host it locally in my Dev machine for a long time. When I have it interesting enough to share with others, I would allow one or two others to access my server. This requires setting up port forwarding and white listing their IP addresses so my cable provider doesn't think I'm running a server on my residential internet plan. But if I'm using best practices and frameworks, I imagine it would be easy to have some commercial data warehouse host it. This will be my first attempt at this, and I am a team of one person. I don't have the resources to give this game production values that would make it go viral or require major backend throughput. But if for some reason that were the case, I could use a cloud-based resource to up-scale the backend.
+
+9. Do you want to support offline play eventually?
+Answer: I don't think so. All game data would probably be stored on the server, so it would require an internet connection.
+
+
+User-Generated Content
+10. Should users be able to author campaigns using a graphical editor?
+Answer: Yes. But I think that becomes an easy feature to enable once I have such an editor for myself to create campaigns with.
+
+11. Should campaigns be shareable between players?
+Answer: Yes. A campaign would need to share the world I am creating. If it references existing elements that have been officially published to the world, it makes it easier to integrate. If they are introducing whole new terrains or lands far removed from the other campaigns, the Dungeon Master would need to coordinate and approve its addition to the world. But once published, everyone should have access to it.
+
+If you'd like, the next step can be refining the intended scale and architectural boundaries so we can identify early design decisions that will reduce future rewrites
+
+Below is a distilled, high-level synthesis of your answers and how they shape concrete architectural and technology choices. This will help you identify what to research next and what early design decisions will prevent future rewrites.
+
+1. World Size and Terrain Representation
+You want:
+A potentially planet-scale world (up to ~5×10¹⁴ m²)
+Sparse representation
+Paging / hierarchical loading
+Small sandbox maps early on (100×100 tiles)
+Implication: Use a hierarchical, chunked world structure
+Rather than one tile array, model the world in chunks (“regions”):
+Example hierarchy:
+Planet → Region (100 km²) → Sector (1 km²) → Tile (1 m²)
+Only load/populate chunks used by:
+Players
+NPCs (when autonomous)
+Active events
+Technologies to investigate
+Quadtrees or geohash grids for spatial partitioning
+Sparse storage via document databases or custom binary chunk files
+Procedural generation on demand (Perlin noise, OpenSimplex, etc.)
+This lets a tiny playable map (10k tiles) and a large planetary world share the same representation.
+2. Player Count and Campaign Persistence
+You anticipate:
+Initially 1 player
+Later up to ~10 per campaign
+Persistent state between sessions
+Implication: A turn-based, transaction-safe “campaign state machine”
+Server needs:
+Turn queue
+Persistent state snapshots
+Ability to resume from snapshots
+Locking/consistency for multiple players submitting turns
+Technologies to investigate
+Redis: turn queues, ephemeral state
+PostgreSQL / MySQL: persistent state
+Event sourcing or snapshot + diff log
+Server authoritative gameplay (no logic on clients)
+3. AI Evolution Over Time
+Early:
+Rule-based NPCs only
+Later:
+Autonomous world simulation
+RL agents making tactical decisions
+LLM agents doing dialogue
+Implication: Clean separation between AI layer and mechanics layer
+Design a clear, stable API for decision-making:
+AI receives: current turn state / entity perceptions / allowed actions
+AI returns: an action choice
+This enables:
+Rule-based early AI
+RL agents later
+Human override (DM mode)
+Technologies to investigate
+Rule-based:
+Custom decision trees or influence maps
+RL:
+Stable Baselines 3
+RLlib
+Gymnasium (custom environment for training)
+Dialogue:
+Local LLM or online LLM interface
+A constrained prompt engine for NPCs
+4. Visuals: 2D First, 3D Later
+You plan:
+2D top-down initial view
+Eventually 3D polygonal characters, animations, and freely rotating camera
+3D animations are aesthetic, not mechanical
+Implication: Keep view layer fully separate from world model
+World coordinates, characters, tiles, etc., must be view-agnostic:
+A tile is a tile whether drawn as 2D square or floor polygon
+Character actions send animation cues to clients, not logic
+Technologies to investigate (2D)
+Phaser — largest ecosystem, good for tilemaps
+PixiJS — high-performance renderer if you want to custom-build gameplay layer
+Tiled Map Editor — widely used for 2D tile maps
+Technologies to investigate (3D)
+Three.js — commonly used, good community
+Babylon.js — more engine-like, easier scene graph management
+GLTF models for importing characters and animations
+Prefabs for “action animations” (attack, cast, shoot)
+Your later 3D system can load the same world data as 2D.
+5. Backend Technology Choice
+Based on your answers:
+Python backend makes early development easier
+Reasons:
+Fast prototyping of procedural generation
+Natural home for RL and LLM integrations
+Less boilerplate for game logic
+Easier for single-developer iteration
+Frameworks:
+FastAPI (strong async support + WebSocket support)
+Pydantic for strict data models
+SQLAlchemy / SQLModel for storage
+Java backend remains viable if you want:
+Strong typing
+Large-scale concurrency
+A more static and structured system
+But you’ll likely lose velocity on AI-related experimentation.
+6. Networking and Multiplayer
+Your game is turn-based but persistent. You’ll want:
+WebSockets for state updates
+REST API for commands
+RPC-like endpoints for AI
+Technologies to investigate
+FastAPI WebSockets or Spring WebFlux
+JWT for auth
+State diffs (not full map resend each turn)
+MessagePack or Protocol Buffers for efficient payloads
+7. Deployment Considerations
+Your answers imply:
+Development will run on your local machine
+Later small-scale remote access for friends
+No offline mode
+Large-scale hosting optional
+Implication: Keep deployment simple
+Early on:
+Local FastAPI server
+PostgreSQL running locally
+Static front-end files served by backend or a simple local server
+Later:
+Could move to:
+DigitalOcean droplet
+AWS EC2
+Render.com
+Fly.io
+Ensure you maintain:
+A stateless backend
+Load separated into web server + DB server later
+8. User-Generated Campaigns
+You want:
+Graphical campaign editor
+Shareable content
+World contributions reviewable by DM
+Future global world spanning many campaigns
+Implication: Represent campaigns as data, not code
+Campaign content should be:
+JSON / YAML documents
+Referencing world objects by IDs
+Containing layout, story nodes, encounter tables
+Saved and versioned server-side
+This prepares for:
+Campaign templates
+Generated campaigns
+User edits
+Community sharing
+Technologies to investigate
+Tiled (2D) map editor + import pipeline
+Custom JSON schema for quests / dialogues / encounters
+Possibly graph-based story tools (similar to Ink, Yarn Spinner)
+9. Recommended Research Areas (Short List)
+Backend
+FastAPI
+Pydantic models
+WebSockets
+PostgreSQL
+Redis
+Event sourcing / turn log snapshots
+World Modeling
+Chunked tile storage
+Quadtrees / spatial indexing
+Procedural generation (Perlin noise, maze algorithms)
+Client
+Phaser vs PixiJS (2D)
+Three.js vs Babylon.js (3D)
+Tiled Map Editor
+AI
+Custom rule-based engine
+RLlib or Stable Baselines for future RL
+Dialog-focused LLM integration as separate service
+Formats
+GLTF for 3D models
+MessagePack or Protocol Buffers for network payloads
+Before digging deeper
+If you want, we can now refine:
+The world model (tile size, chunk structure, coordinate system)
+The gameplay API (action schema, turn-resolution flow)
+The client update protocol (delta updates, map streaming)
+The division between backend logic and client rendering
+Your minimum viable product (MVP) features and dependencies
+Choose the next area you want to drill into, and I can help you explore options with tradeoffs.

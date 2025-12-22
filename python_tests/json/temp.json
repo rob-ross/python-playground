@@ -1,0 +1,6167 @@
+{
+  "currentTime": 1765488008759,
+  "version": 2,
+  "status": "OK",
+  "code": 200,
+  "text": "OK",
+  "data": {
+    "limitExceeded": false,
+    "entry": {
+      "stopId": "BKK_F01005",
+      "routeIds": [
+        "BKK_3470",
+        "BKK_F3470",
+        "BKK_3480",
+        "BKK_3490",
+        "BKK_F3490"
+      ],
+      "alertIds": [],
+      "nearbyStopIds": [],
+      "stopTimes": [
+        {
+          "stopHeadsign": "Kelenföld vasútállomás M",
+          "arrivalTime": 1765488300,
+          "departureTime": 1765488300,
+          "stopSequence": 2,
+          "tripId": "BKK_C93072549",
+          "serviceDate": "20251211",
+          "wheelchairAccessible": false,
+          "mayRequireBooking": false,
+          "canceled": false,
+          "alertIds": [
+            "BKK_bkkinfo-133960"
+          ],
+          "pickupAllowed": true,
+          "dropOffAllowed": true
+        },
+        {
+          "stopHeadsign": "Kelenföld vasútállomás M",
+          "arrivalTime": 1765489500,
+          "departureTime": 1765489500,
+          "stopSequence": 2,
+          "tripId": "BKK_C93072553",
+          "serviceDate": "20251211",
+          "wheelchairAccessible": false,
+          "mayRequireBooking": false,
+          "canceled": false,
+          "alertIds": [
+            "BKK_bkkinfo-133960"
+          ],
+          "pickupAllowed": true,
+          "dropOffAllowed": true
+        }
+      ]
+    },
+    "references": {
+      "agencies": {
+        "BKK_BKK": {
+          "id": "BKK_BKK",
+          "name": "BKK",
+          "url": "http://www.bkk.hu",
+          "timezone": "Europe/Budapest",
+          "lang": "hu",
+          "phone": "+36 1 3 255 255"
+        },
+        "BKK_MAV": {
+          "id": "BKK_MAV",
+          "name": "MÁV Személyszállítási Zrt. - MÁV",
+          "url": "https://www.mavcsoport.hu",
+          "timezone": "Europe/Budapest",
+          "lang": "hu",
+          "phone": "+36 (1) 3 49 49 49"
+        },
+        "volan_volan": {
+          "id": "volan_volan",
+          "name": "Volánbusz Zrt.",
+          "url": "volanbusz.hu",
+          "timezone": "Europe/Budapest"
+        },
+        "BKK_HEV": {
+          "id": "BKK_HEV",
+          "name": "MÁV Személyszállítási Zrt. - HÉV",
+          "url": "https://mavcsoport.hu",
+          "timezone": "Europe/Budapest",
+          "lang": "hu",
+          "phone": "+36 (1) 3 49 49 49"
+        }
+      },
+      "routes": {
+        "BKK_3040": {
+          "id": "BKK_3040",
+          "shortName": "4",
+          "description": "Újbuda-központ M | Széll Kálmán tér M",
+          "type": "TRAM",
+          "color": "FFD800",
+          "textColor": "000000",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "4",
+          "bikesAllowed": false,
+          "style": {
+            "color": "FFD800",
+            "icon": {
+              "type": "BOX",
+              "text": "4",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "tram",
+              "color": "FFD800",
+              "secondaryColor": "000000"
+            },
+            "groupId": 3
+          },
+          "sortOrder": 15
+        },
+        "BKK_3560": {
+          "id": "BKK_3560",
+          "shortName": "56",
+          "description": "Városház tér | Hűvösvölgy",
+          "type": "TRAM",
+          "color": "FFD800",
+          "textColor": "000000",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "56",
+          "bikesAllowed": false,
+          "style": {
+            "color": "FFD800",
+            "icon": {
+              "type": "BOX",
+              "text": "56",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "tram",
+              "color": "FFD800",
+              "secondaryColor": "000000"
+            },
+            "groupId": 3
+          },
+          "sortOrder": 44
+        },
+        "BKK_1140": {
+          "id": "BKK_1140",
+          "shortName": "114",
+          "description": "Baross G.-telep, Ispiláng u. | Móricz Zs. körtér M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "114",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "114",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 203
+        },
+        "BKK_3561": {
+          "id": "BKK_3561",
+          "shortName": "56A",
+          "description": "Móricz Zs. körtér M | Hűvösvölgy",
+          "type": "TRAM",
+          "color": "FFD800",
+          "textColor": "000000",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "56A",
+          "bikesAllowed": false,
+          "style": {
+            "color": "FFD800",
+            "icon": {
+              "type": "BOX",
+              "text": "56A",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "tram",
+              "color": "FFD800",
+              "secondaryColor": "000000"
+            },
+            "groupId": 3
+          },
+          "sortOrder": 45
+        },
+        "BKK_1780": {
+          "id": "BKK_1780",
+          "shortName": "178",
+          "description": "Naphegy tér | Deák Ferenc tér M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "178",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "178",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 270
+        },
+        "BKK_Sz": {
+          "id": "BKK_Sz",
+          "shortName": "Sz",
+          "description": "Személyvonat",
+          "type": "RAIL",
+          "color": "2E5EA8",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_MAV",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "Sz",
+          "bikesAllowed": false,
+          "style": {
+            "color": "2E5EA8",
+            "icon": {
+              "type": "BOX",
+              "text": "Sz",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "rail"
+            },
+            "groupId": 8
+          },
+          "sortOrder": 467
+        },
+        "BKK_1540": {
+          "id": "BKK_1540",
+          "shortName": "154",
+          "description": "Infopark - BudaPart | Gazdagréti tér",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "154",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "154",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 246
+        },
+        "BKK_0330": {
+          "id": "BKK_0330",
+          "shortName": "33",
+          "description": "Nagytétény-Diósd vá. | Móricz Zs. körtér M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "33",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "33",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 125
+        },
+        "BKK_9140": {
+          "id": "BKK_9140",
+          "shortName": "914",
+          "description": "Káp.megyer, Mogyoródi-p. | Dél-pesti autóbuszgarázs",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "914",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "914",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 390
+        },
+        "BKK_F3490": {
+          "id": "BKK_F3490",
+          "shortName": "49❆",
+          "description": "Deák Ferenc tér M / Kelenföld vasútállomás M",
+          "type": "TRAM",
+          "color": "FFD800",
+          "textColor": "000000",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "49❆",
+          "bikesAllowed": false,
+          "style": {
+            "color": "FFD800",
+            "icon": {
+              "type": "BOX",
+              "text": "49❆",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "tram",
+              "color": "FFD800",
+              "secondaryColor": "000000"
+            },
+            "groupId": 3
+          },
+          "sortOrder": 38
+        },
+        "BKK_9141": {
+          "id": "BKK_9141",
+          "shortName": "914A",
+          "description": "Újpest-központ M | Határ út M",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "914A",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "914A",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 391
+        },
+        "BKK_2102": {
+          "id": "BKK_2102",
+          "shortName": "210B",
+          "description": "Gyöngyösi utca M | Normafa",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "210B",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "210B",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 294
+        },
+        "BKK_1530": {
+          "id": "BKK_1530",
+          "shortName": "153",
+          "description": "Infopark | Gazdagréti tér",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "153",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "153",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 245
+        },
+        "BKK_1410": {
+          "id": "BKK_1410",
+          "shortName": "141",
+          "description": "Savoya Park | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "141",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "141",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 233
+        },
+        "BKK_1015": {
+          "id": "BKK_1015",
+          "shortName": "101E",
+          "description": "Budatétény vá. (Campona) | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "101E",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "101E",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 190
+        },
+        "BKK_2500": {
+          "id": "BKK_2500",
+          "shortName": "250",
+          "description": "Savoya Park | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "250",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "250",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 324
+        },
+        "BKK_EC": {
+          "id": "BKK_EC",
+          "shortName": "EC",
+          "description": "EuroCity",
+          "type": "RAIL",
+          "color": "2E5EA8",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_MAV",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "EC",
+          "bikesAllowed": false,
+          "style": {
+            "color": "2E5EA8",
+            "icon": {
+              "type": "BOX",
+              "text": "EC",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "rail"
+            },
+            "groupId": 8
+          },
+          "sortOrder": 439
+        },
+        "BKK_2502": {
+          "id": "BKK_2502",
+          "shortName": "250B",
+          "description": "Savoyai Jenő tér | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "250B",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "250B",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 325
+        },
+        "BKK_9312": {
+          "id": "BKK_9312",
+          "shortName": "931",
+          "description": "Zöldmál | Nyugati pályaudvar M",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "931",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "931",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 400
+        },
+        "BKK_2120": {
+          "id": "BKK_2120",
+          "shortName": "212",
+          "description": "Boráros tér H | Normafa",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "212",
+          "bikesAllowed": true,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "212",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 295
+        },
+        "BKK_2121": {
+          "id": "BKK_2121",
+          "shortName": "212A",
+          "description": "Boráros tér H | Svábhegy",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "212A",
+          "bikesAllowed": true,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "212A",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 296
+        },
+        "BKK_2122": {
+          "id": "BKK_2122",
+          "shortName": "212B",
+          "description": "Boráros tér H | Csillebérc, KFKI",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "212B",
+          "bikesAllowed": true,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "212B",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 297
+        },
+        "BKK_G10": {
+          "id": "BKK_G10",
+          "shortName": "G10",
+          "description": "Győr | Budapest-Déli",
+          "type": "RAIL",
+          "color": "AACD46",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_MAV",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "G10",
+          "bikesAllowed": false,
+          "style": {
+            "color": "AACD46",
+            "icon": {
+              "type": "BOX",
+              "text": "G10",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "rail"
+            },
+            "groupId": 8
+          },
+          "sortOrder": 441
+        },
+        "BKK_EN": {
+          "id": "BKK_EN",
+          "shortName": "EN",
+          "description": "EuroNight",
+          "type": "RAIL",
+          "color": "2E5EA8",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_MAV",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "EN",
+          "bikesAllowed": false,
+          "style": {
+            "color": "2E5EA8",
+            "icon": {
+              "type": "BOX",
+              "text": "EN",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "rail"
+            },
+            "groupId": 8
+          },
+          "sortOrder": 440
+        },
+        "BKK_0580": {
+          "id": "BKK_0580",
+          "shortName": "58",
+          "description": "Móricz Zs. körtér M | Balatoni út / Háros utca",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "58",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "58",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 151
+        },
+        "BKK_3170": {
+          "id": "BKK_3170",
+          "shortName": "17",
+          "description": "Savoya Park | Bécsi út / Vörösvári út",
+          "type": "TRAM",
+          "color": "FFD800",
+          "textColor": "000000",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "17",
+          "bikesAllowed": false,
+          "style": {
+            "color": "FFD800",
+            "icon": {
+              "type": "BOX",
+              "text": "17",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "tram",
+              "color": "FFD800",
+              "secondaryColor": "000000"
+            },
+            "groupId": 3
+          },
+          "sortOrder": 21
+        },
+        "BKK_9791": {
+          "id": "BKK_9791",
+          "shortName": "979A",
+          "description": "Csepel, Csillagtelep | Deák Ferenc tér M",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "979A",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "979A",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 425
+        },
+        "BKK_9790": {
+          "id": "BKK_9790",
+          "shortName": "979",
+          "description": "Csepel, Csillagtelep | Újpalota, Nyírpalota út",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "979",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "979",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 424
+        },
+        "BKK_S12": {
+          "id": "BKK_S12",
+          "shortName": "S12",
+          "description": "Oroszlány | Budapest-Déli",
+          "type": "RAIL",
+          "color": "00AFF0",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_MAV",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "S12",
+          "bikesAllowed": false,
+          "style": {
+            "color": "00AFF0",
+            "icon": {
+              "type": "BOX",
+              "text": "S12",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "rail"
+            },
+            "groupId": 8
+          },
+          "sortOrder": 454
+        },
+        "BKK_S10": {
+          "id": "BKK_S10",
+          "shortName": "S10",
+          "description": "Győr | Budapest-Déli",
+          "type": "RAIL",
+          "color": "00AFF0",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_MAV",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "S10",
+          "bikesAllowed": false,
+          "style": {
+            "color": "00AFF0",
+            "icon": {
+              "type": "BOX",
+              "text": "S10",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "rail"
+            },
+            "groupId": 8
+          },
+          "sortOrder": 453
+        },
+        "BKK_F4720": {
+          "id": "BKK_F4720",
+          "shortName": "72❆",
+          "description": "Zugló vasútállomás | Orczy tér",
+          "type": "TROLLEYBUS",
+          "color": "E41F18",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "72❆",
+          "bikesAllowed": false,
+          "style": {
+            "color": "E41F18",
+            "icon": {
+              "type": "BOX",
+              "text": "72❆",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "trolleybus",
+              "color": "E41F18",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 4
+          },
+          "sortOrder": 65
+        },
+        "BKK_0331": {
+          "id": "BKK_0331",
+          "shortName": "33A",
+          "description": "Móricz Zsigmond körtér M | Kondorosi út",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "33A",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "33A",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 126
+        },
+        "BKK_2510": {
+          "id": "BKK_2510",
+          "shortName": "251",
+          "description": "Savoya Park | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "251",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "251",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 326
+        },
+        "BKK_2235": {
+          "id": "BKK_2235",
+          "shortName": "223E",
+          "description": "Boráros tér H | Pesterzsébeti lakótelep",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "223E",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "223E",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 308
+        },
+        "BKK_2511": {
+          "id": "BKK_2511",
+          "shortName": "251A",
+          "description": "Városház tér | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "251A",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "251A",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 327
+        },
+        "BKK_F1335": {
+          "id": "BKK_F1335",
+          "shortName": "133E❆",
+          "description": "Újpalota, Nyírpalota út | Nagytétény, ipartelep",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "133E❆",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "133E❆",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 222
+        },
+        "BKK_2910": {
+          "id": "BKK_2910",
+          "shortName": "291",
+          "description": "Zugliget, Libegő | Nyugati pályaudvar M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "291",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "291",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 355
+        },
+        "BKK_2515": {
+          "id": "BKK_2515",
+          "shortName": "251E",
+          "description": "Városház tér | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "251E",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "251E",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 328
+        },
+        "BKK_9720": {
+          "id": "BKK_9720",
+          "shortName": "972",
+          "description": "Törökbálint, Nyár utca | Móricz Zs. körtér M",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "972",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "972",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 420
+        },
+        "volan_775": {
+          "id": "volan_775",
+          "shortName": "775",
+          "description": "Gyermely, Semmelweis utca | Budapest, Kelenföld vasútállomás",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "775",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "775",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 836
+        },
+        "volan_774": {
+          "id": "volan_774",
+          "shortName": "774",
+          "description": "Perbál, autóbusz-forduló | Budapest, Kelenföld vasútállomás",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "774",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "774",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 835
+        },
+        "BKK_2130": {
+          "id": "BKK_2130",
+          "shortName": "213",
+          "description": "Donát-hegy | Móricz Zs. körtér M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "213",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "213",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 298
+        },
+        "volan_773": {
+          "id": "volan_773",
+          "shortName": "773",
+          "description": "Budajenő, Petőfi Sándor utca | Budapest, Kelenföld vá. (Őrmező)",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "773",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "773",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 834
+        },
+        "volan_779": {
+          "id": "volan_779",
+          "shortName": "779",
+          "description": "Nyergesújfalu, gimnázium | Budapest, Kelenföld vá. (Őrmező)",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "779",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "779",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 838
+        },
+        "BKK_9722": {
+          "id": "BKK_9722",
+          "shortName": "972B",
+          "description": "Móricz Zsigmond körtér M | Törökbálint, Nyár utca",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "972B",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "972B",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 421
+        },
+        "BKK_5400": {
+          "id": "BKK_5400",
+          "shortName": "M4",
+          "description": "Kelenföld vasútállomás | Keleti pályaudvar",
+          "type": "SUBWAY",
+          "color": "4CA22F",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "CIRCLE",
+          "iconDisplayText": "4",
+          "bikesAllowed": false,
+          "style": {
+            "color": "4CA22F",
+            "stop": {
+              "colors": [
+                "777777"
+              ],
+              "type": "PRIORITY",
+              "image": "route-icon-M4"
+            },
+            "icon": {
+              "type": "CIRCLE",
+              "text": "4",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "subway"
+            },
+            "groupId": 1
+          },
+          "sortOrder": 3
+        },
+        "BKK_9600": {
+          "id": "BKK_9600",
+          "shortName": "960",
+          "description": "B.megyer, Újmegyeri tér | Móricz Zs. körtér M",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "960",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "960",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 415
+        },
+        "volan_777": {
+          "id": "volan_777",
+          "shortName": "777",
+          "description": "Nagysáp, autóbusz-forduló | Budapest, Kelenföld vasútállomás",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "777",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "777",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 837
+        },
+        "BKK_0110": {
+          "id": "BKK_0110",
+          "shortName": "11",
+          "description": "Nagybányai út | Batthyány tér M H",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "11",
+          "bikesAllowed": true,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "11",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 97
+        },
+        "BKK_F3190": {
+          "id": "BKK_F3190",
+          "shortName": "19❆",
+          "description": "Kelenföld vasútállomás M | Bécsi út / Vörösvári út",
+          "type": "TRAM",
+          "color": "FFD800",
+          "textColor": "000000",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "19❆",
+          "bikesAllowed": false,
+          "style": {
+            "color": "FFD800",
+            "icon": {
+              "type": "BOX",
+              "text": "19❆",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "tram",
+              "color": "FFD800",
+              "secondaryColor": "000000"
+            },
+            "groupId": 3
+          },
+          "sortOrder": 24
+        },
+        "BKK_9161": {
+          "id": "BKK_9161",
+          "shortName": "916A",
+          "description": "Deák Ferenc tér M / Széll Kálmán tér M",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "916A",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "916A",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 394
+        },
+        "BKK_9160": {
+          "id": "BKK_9160",
+          "shortName": "916",
+          "description": "Uránia | Széll Kálmán tér M",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "916",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "916",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 393
+        },
+        "BKK_F3470": {
+          "id": "BKK_F3470",
+          "shortName": "47❆",
+          "description": "Városház tér | Deák Ferenc tér M",
+          "type": "TRAM",
+          "color": "FFD800",
+          "textColor": "000000",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "47❆",
+          "bikesAllowed": false,
+          "style": {
+            "color": "FFD800",
+            "icon": {
+              "type": "BOX",
+              "text": "47❆",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "tram",
+              "color": "FFD800",
+              "secondaryColor": "000000"
+            },
+            "groupId": 3
+          },
+          "sortOrder": 35
+        },
+        "BKK_3060": {
+          "id": "BKK_3060",
+          "shortName": "6",
+          "description": "Móricz Zs. körtér M | Széll Kálmán tér M",
+          "type": "TRAM",
+          "color": "FFD800",
+          "textColor": "000000",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "6",
+          "bikesAllowed": false,
+          "style": {
+            "color": "FFD800",
+            "icon": {
+              "type": "BOX",
+              "text": "6",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "tram",
+              "color": "FFD800",
+              "secondaryColor": "000000"
+            },
+            "groupId": 3
+          },
+          "sortOrder": 16
+        },
+        "BKK_0070": {
+          "id": "BKK_0070",
+          "shortName": "7",
+          "description": "Újpalota, Nyírpalota út | Albertfalva vasútállomás",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "7",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "7",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 90
+        },
+        "BKK_F1441": {
+          "id": "BKK_F1441",
+          "shortName": "14-41❆",
+          "description": "Káposztásmegyer, Megyeri út / Kamaraerdei Ifjúsági Park",
+          "type": "TRAM",
+          "color": "FFD800",
+          "textColor": "000000",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "14-41❆",
+          "bikesAllowed": false,
+          "style": {
+            "color": "FFD800",
+            "icon": {
+              "type": "BOX",
+              "text": "14-41❆",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "tram",
+              "color": "FFD800",
+              "secondaryColor": "000000"
+            },
+            "groupId": 3
+          },
+          "sortOrder": 19
+        },
+        "BKK_3610": {
+          "id": "BKK_3610",
+          "shortName": "61",
+          "description": "Móricz Zs. körtér M | Hűvösvölgy",
+          "type": "TRAM",
+          "color": "FFD800",
+          "textColor": "000000",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "61",
+          "bikesAllowed": false,
+          "style": {
+            "color": "FFD800",
+            "icon": {
+              "type": "BOX",
+              "text": "61",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "tram",
+              "color": "FFD800",
+              "secondaryColor": "000000"
+            },
+            "groupId": 3
+          },
+          "sortOrder": 51
+        },
+        "BKK_2400": {
+          "id": "BKK_2400",
+          "shortName": "240",
+          "description": "Móricz Zs. körtér M | Budaörsi lakótelep",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "240",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "240",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 321
+        },
+        "volan_770": {
+          "id": "volan_770",
+          "shortName": "770",
+          "description": "Kisbér, autóbusz-állomás | Budapest, Déli pályaudvar",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "770",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "770",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 833
+        },
+        "BKK_9731": {
+          "id": "BKK_9731",
+          "shortName": "973A",
+          "description": "Rákospalota, MÁV-telep | Városház tér",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "973A",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "973A",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 423
+        },
+        "BKK_3470": {
+          "id": "BKK_3470",
+          "shortName": "47",
+          "description": "Városház tér | Deák Ferenc tér M",
+          "type": "TRAM",
+          "color": "FFD800",
+          "textColor": "000000",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "47",
+          "bikesAllowed": false,
+          "style": {
+            "color": "FFD800",
+            "icon": {
+              "type": "BOX",
+              "text": "47",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "tram",
+              "color": "FFD800",
+              "secondaryColor": "000000"
+            },
+            "groupId": 3
+          },
+          "sortOrder": 34
+        },
+        "BKK_9730": {
+          "id": "BKK_9730",
+          "shortName": "973",
+          "description": "Újpalota, Szentmihályi út | Nagytétény, ipartelep",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "973",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "973",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 422
+        },
+        "BKK_1050": {
+          "id": "BKK_1050",
+          "shortName": "105",
+          "description": "Gyöngyösi utca M | Apor Vilmos tér",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "105",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "105",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 194
+        },
+        "volan_764": {
+          "id": "volan_764",
+          "shortName": "764",
+          "description": "Biatorbágy, Tópark | Budapest, Kelenföld vá. (Őrmező)",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "764",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "764",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 830
+        },
+        "BKK_2140": {
+          "id": "BKK_2140",
+          "shortName": "214",
+          "description": "Baross G.-telep, Ispiláng u. | Móricz Zs. körtér M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "214",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "214",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 299
+        },
+        "volan_763": {
+          "id": "volan_763",
+          "shortName": "763",
+          "description": "Etyek, Botpuszta | Budapest, Kelenföld vasútállomás",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "763",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "763",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 829
+        },
+        "volan_762": {
+          "id": "volan_762",
+          "shortName": "762",
+          "description": "Sóskút, Iskola | Budapest, Kelenföld vasútállomás",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "762",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "762",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 828
+        },
+        "volan_767": {
+          "id": "volan_767",
+          "shortName": "767",
+          "description": "Etyek, Botpuszta | Budapest, Kelenföld vasútállomás",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "767",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "767",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 832
+        },
+        "BKK_F3180": {
+          "id": "BKK_F3180",
+          "shortName": "18❆",
+          "description": "Savoya Park | Szent János Kórház",
+          "type": "TRAM",
+          "color": "FFD800",
+          "textColor": "000000",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "18❆",
+          "bikesAllowed": false,
+          "style": {
+            "color": "FFD800",
+            "icon": {
+              "type": "BOX",
+              "text": "18❆",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "tram",
+              "color": "FFD800",
+              "secondaryColor": "000000"
+            },
+            "groupId": 3
+          },
+          "sortOrder": 22
+        },
+        "BKK_0880": {
+          "id": "BKK_0880",
+          "shortName": "88",
+          "description": "Budatétény vá. (Campona) | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "88",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "88",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 173
+        },
+        "BKK_0085": {
+          "id": "BKK_0085",
+          "shortName": "8E",
+          "description": "Újpalota, Nyírpalota út | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "8E",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "8E",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 94
+        },
+        "BKK_3190": {
+          "id": "BKK_3190",
+          "shortName": "19",
+          "description": "Kelenföld vasútállomás M | Bécsi út / Vörösvári út",
+          "type": "TRAM",
+          "color": "FFD800",
+          "textColor": "000000",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "19",
+          "bikesAllowed": false,
+          "style": {
+            "color": "FFD800",
+            "icon": {
+              "type": "BOX",
+              "text": "19",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "tram",
+              "color": "FFD800",
+              "secondaryColor": "000000"
+            },
+            "groupId": 3
+          },
+          "sortOrder": 23
+        },
+        "BKK_H5": {
+          "id": "BKK_H5",
+          "shortName": "H5",
+          "description": "Szentendre | Batthyány tér",
+          "type": "RAIL",
+          "color": "8A236C",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_HEV",
+          "iconDisplayType": "CIRCLE",
+          "iconDisplayText": "5",
+          "bikesAllowed": false,
+          "style": {
+            "color": "8A236C",
+            "stop": {
+              "colors": [
+                "777777"
+              ],
+              "image": "route-icon-H5"
+            },
+            "icon": {
+              "type": "CIRCLE",
+              "text": "5",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "suburban-railway"
+            },
+            "groupId": 2
+          },
+          "sortOrder": 4
+        },
+        "BKK_S30": {
+          "id": "BKK_S30",
+          "shortName": "S30",
+          "description": "Siófok | Budapest-Déli",
+          "type": "RAIL",
+          "color": "00AFF0",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_MAV",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "S30",
+          "bikesAllowed": false,
+          "style": {
+            "color": "00AFF0",
+            "icon": {
+              "type": "BOX",
+              "text": "S30",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "rail"
+            },
+            "groupId": 8
+          },
+          "sortOrder": 456
+        },
+        "BKK_OP19": {
+          "id": "BKK_OP19",
+          "shortName": "19",
+          "longName": "Villamospótló (üzemzavar esetén)",
+          "description": "Kelenföld vasútállomás M | Bécsi út / Vörösvári út",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "19",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "19",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 106
+        },
+        "BKK_F0070": {
+          "id": "BKK_F0070",
+          "shortName": "7❆",
+          "description": "Újpalota, Nyírpalota út | Albertfalva vasútállomás",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "7❆",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "7❆",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 93
+        },
+        "BKK_0910": {
+          "id": "BKK_0910",
+          "shortName": "91",
+          "description": "Széll Kálmán tér M | Nyugati pályaudvar M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "91",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "91",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 176
+        },
+        "BKK_0871": {
+          "id": "BKK_0871",
+          "shortName": "87A",
+          "description": "Kamaraerdő | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "87A",
+          "bikesAllowed": true,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "87A",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 172
+        },
+        "BKK_S36": {
+          "id": "BKK_S36",
+          "shortName": "S36",
+          "description": "Martonvásár | Budapest-Kelenföld",
+          "type": "RAIL",
+          "color": "00AFF0",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_MAV",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "S36",
+          "bikesAllowed": false,
+          "style": {
+            "color": "00AFF0",
+            "icon": {
+              "type": "BOX",
+              "text": "S36",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "rail"
+            },
+            "groupId": 8
+          },
+          "sortOrder": 457
+        },
+        "BKK_0870": {
+          "id": "BKK_0870",
+          "shortName": "87",
+          "description": "Mechanikai Művek | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "87",
+          "bikesAllowed": true,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "87",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 171
+        },
+        "BKK_4830": {
+          "id": "BKK_4830",
+          "shortName": "83",
+          "description": "Fővám tér M | Népliget M",
+          "type": "TROLLEYBUS",
+          "color": "E41F18",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "83",
+          "bikesAllowed": false,
+          "style": {
+            "color": "E41F18",
+            "icon": {
+              "type": "BOX",
+              "text": "83",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "trolleybus",
+              "color": "E41F18",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 4
+          },
+          "sortOrder": 83
+        },
+        "BKK_1720": {
+          "id": "BKK_1720",
+          "shortName": "172",
+          "description": "Törökbálint, Nyár utca | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "172",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "172",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 265
+        },
+        "volan_760": {
+          "id": "volan_760",
+          "shortName": "760",
+          "description": "Etyek, Botpuszta | Budapest, Kelenföld vasútállomás",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "760",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "760",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 827
+        },
+        "BKK_3480": {
+          "id": "BKK_3480",
+          "shortName": "48",
+          "description": "Deák Ferenc tér M / Savoya Park",
+          "type": "TRAM",
+          "color": "FFD800",
+          "textColor": "000000",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "48",
+          "bikesAllowed": false,
+          "style": {
+            "color": "FFD800",
+            "icon": {
+              "type": "BOX",
+              "text": "48",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "tram",
+              "color": "FFD800",
+              "secondaryColor": "000000"
+            },
+            "groupId": 3
+          },
+          "sortOrder": 36
+        },
+        "BKK_G40": {
+          "id": "BKK_G40",
+          "shortName": "G40",
+          "description": "Dombóvár | Budapest-Déli",
+          "type": "RAIL",
+          "color": "AACD46",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_MAV",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "G40",
+          "bikesAllowed": false,
+          "style": {
+            "color": "AACD46",
+            "icon": {
+              "type": "BOX",
+              "text": "G40",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "rail"
+            },
+            "groupId": 8
+          },
+          "sortOrder": 442
+        },
+        "volan_710": {
+          "id": "volan_710",
+          "shortName": "710",
+          "description": "Százhalombatta, autóbusz-forduló | Budapest, Kelenföld vasútállomás",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "710",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "710",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 792
+        },
+        "volan_798": {
+          "id": "volan_798",
+          "shortName": "798",
+          "description": "Perbál, Központ | Budapest, Kelenföld vá. (Őrmező)",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "798",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "798",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 853
+        },
+        "BKK_9500": {
+          "id": "BKK_9500",
+          "shortName": "950",
+          "description": "Rákospalota, Kossuth utca | Pestszentimre vasútáll.",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "950",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "950",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 411
+        },
+        "BKK_0090": {
+          "id": "BKK_0090",
+          "shortName": "9",
+          "description": "Kőbánya alsó vasútáll. | Óbuda, Bogdáni út",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "9",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "9",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 95
+        },
+        "BKK_9900": {
+          "id": "BKK_9900",
+          "shortName": "990",
+          "description": "Rákoskert | Normafa",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "990",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "990",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 427
+        },
+        "BKK_G44": {
+          "id": "BKK_G44",
+          "shortName": "G44",
+          "description": "Székesfehérvár | Budapest-Déli",
+          "type": "RAIL",
+          "color": "AACD46",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_MAV",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "G44",
+          "bikesAllowed": false,
+          "style": {
+            "color": "AACD46",
+            "icon": {
+              "type": "BOX",
+              "text": "G44",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "rail"
+            },
+            "groupId": 8
+          },
+          "sortOrder": 444
+        },
+        "BKK_5300": {
+          "id": "BKK_5300",
+          "shortName": "M3",
+          "description": "Kőbánya-Kispest | Újpest-központ",
+          "type": "SUBWAY",
+          "color": "005CA5",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "CIRCLE",
+          "iconDisplayText": "3",
+          "bikesAllowed": false,
+          "style": {
+            "color": "005CA5",
+            "stop": {
+              "colors": [
+                "777777"
+              ],
+              "type": "PRIORITY",
+              "image": "route-icon-M3"
+            },
+            "icon": {
+              "type": "CIRCLE",
+              "text": "3",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "subway"
+            },
+            "groupId": 1
+          },
+          "sortOrder": 2
+        },
+        "volan_712": {
+          "id": "volan_712",
+          "shortName": "712",
+          "description": "Százhalombatta, autóbusz-forduló | Budapest, Kelenföld vasútállomás",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "712",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "712",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 793
+        },
+        "BKK_G43": {
+          "id": "BKK_G43",
+          "shortName": "G43",
+          "description": "Székesfehérvár | Kőbánya-Kispest",
+          "type": "RAIL",
+          "color": "AACD46",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_MAV",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "G43",
+          "bikesAllowed": false,
+          "style": {
+            "color": "AACD46",
+            "icon": {
+              "type": "BOX",
+              "text": "G43",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "rail"
+            },
+            "groupId": 8
+          },
+          "sortOrder": 443
+        },
+        "volan_799": {
+          "id": "volan_799",
+          "shortName": "799",
+          "description": "Piliscsaba, vasútállomás | Budapest, Kelenföld vasútállomás",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "799",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "799",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 854
+        },
+        "BKK_9501": {
+          "id": "BKK_9501",
+          "shortName": "950A",
+          "description": "Rákospalota, Kossuth utca | Szarvas csárda tér",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "950A",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "950A",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 412
+        },
+        "volan_V080A": {
+          "id": "volan_V080A",
+          "shortName": "V080A",
+          "description": "Budapest, Kelenföld vasútállomás - MÁVbusz | Budapest, Keleti pályaudvar",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "V080A",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "V080A",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 923
+        },
+        "volan_715": {
+          "id": "volan_715",
+          "shortName": "715",
+          "description": "Százhalombatta, Régészeti Park | Budapest, Kelenföld vasútállomás",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "715",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "715",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 794
+        },
+        "BKK_S40": {
+          "id": "BKK_S40",
+          "shortName": "S40",
+          "description": "Dombóvár | Budapest-Déli",
+          "type": "RAIL",
+          "color": "00AFF0",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_MAV",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "S40",
+          "bikesAllowed": false,
+          "style": {
+            "color": "00AFF0",
+            "icon": {
+              "type": "BOX",
+              "text": "S40",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "rail"
+            },
+            "groupId": 8
+          },
+          "sortOrder": 458
+        },
+        "BKK_9340": {
+          "id": "BKK_9340",
+          "shortName": "934",
+          "description": "Békásmegyer H | Nyugati pályaudvar M",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "934",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "934",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 404
+        },
+        "BKK_F3561": {
+          "id": "BKK_F3561",
+          "shortName": "56A❆",
+          "description": "Hűvösvölgy / Móricz Zsigmond körtér M",
+          "type": "TRAM",
+          "color": "FFD800",
+          "textColor": "000000",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "56A❆",
+          "bikesAllowed": false,
+          "style": {
+            "color": "FFD800",
+            "icon": {
+              "type": "BOX",
+              "text": "56A❆",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "tram",
+              "color": "FFD800",
+              "secondaryColor": "000000"
+            },
+            "groupId": 3
+          },
+          "sortOrder": 46
+        },
+        "BKK_S42": {
+          "id": "BKK_S42",
+          "shortName": "S42",
+          "description": "Dunaújváros | Budapest-Déli",
+          "type": "RAIL",
+          "color": "00AFF0",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_MAV",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "S42",
+          "bikesAllowed": false,
+          "style": {
+            "color": "00AFF0",
+            "icon": {
+              "type": "BOX",
+              "text": "S42",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "rail"
+            },
+            "groupId": 8
+          },
+          "sortOrder": 459
+        },
+        "BKK_0402": {
+          "id": "BKK_0402",
+          "shortName": "40B",
+          "description": "Budaörsi lakótelep | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "40B",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "40B",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 134
+        },
+        "BKK_9180": {
+          "id": "BKK_9180",
+          "shortName": "918",
+          "description": "Óbudai autóbuszgarázs | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "918",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "918",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 395
+        },
+        "BKK_0400": {
+          "id": "BKK_0400",
+          "shortName": "40",
+          "description": "Budaörsi lakótelep | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "40",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "40",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 133
+        },
+        "BKK_VP06": {
+          "id": "BKK_VP06",
+          "shortName": "6",
+          "description": "Móricz Zs. körtér M | Széll Kálmán tér M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "6",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "6",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 89
+        },
+        "BKK_0881": {
+          "id": "BKK_0881",
+          "shortName": "88A",
+          "description": "Törökbálint, Márta utca | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "88A",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "88A",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 174
+        },
+        "BKK_IC": {
+          "id": "BKK_IC",
+          "shortName": "IC",
+          "description": "InterCity",
+          "type": "RAIL",
+          "color": "2E5EA8",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_MAV",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "IC",
+          "bikesAllowed": false,
+          "style": {
+            "color": "2E5EA8",
+            "icon": {
+              "type": "BOX",
+              "text": "IC",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "rail"
+            },
+            "groupId": 8
+          },
+          "sortOrder": 450
+        },
+        "BKK_4720": {
+          "id": "BKK_4720",
+          "shortName": "72",
+          "description": "Zugló vasútállomás | Orczy tér",
+          "type": "TROLLEYBUS",
+          "color": "E41F18",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "72",
+          "bikesAllowed": false,
+          "style": {
+            "color": "E41F18",
+            "icon": {
+              "type": "BOX",
+              "text": "72",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "trolleybus",
+              "color": "E41F18",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 4
+          },
+          "sortOrder": 64
+        },
+        "BKK_1730": {
+          "id": "BKK_1730",
+          "shortName": "173",
+          "description": "Törökbálint vasútállomás | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "173",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "173",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 266
+        },
+        "BKK_1335": {
+          "id": "BKK_1335",
+          "shortName": "133E",
+          "description": "Újpalota, Nyírpalota út | Nagytétény, ipartelep",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "133E",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "133E",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 221
+        },
+        "BKK_0405": {
+          "id": "BKK_0405",
+          "shortName": "40E",
+          "description": "Budaörsi lakótelep | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "40E",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "40E",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 135
+        },
+        "BKK_2160": {
+          "id": "BKK_2160",
+          "shortName": "216",
+          "description": "Dísz tér | Deák Ferenc tér M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "216",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "216",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 300
+        },
+        "BKK_3010": {
+          "id": "BKK_3010",
+          "shortName": "1",
+          "description": "Kelenföld vasútállomás M | Bécsi út / Vörösvári út",
+          "type": "TRAM",
+          "color": "FFD800",
+          "textColor": "000000",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "1",
+          "bikesAllowed": false,
+          "style": {
+            "color": "FFD800",
+            "icon": {
+              "type": "BOX",
+              "text": "1",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "tram",
+              "color": "FFD800",
+              "secondaryColor": "000000"
+            },
+            "groupId": 3
+          },
+          "sortOrder": 9
+        },
+        "BKK_1110": {
+          "id": "BKK_1110",
+          "shortName": "111",
+          "description": "Óbuda, Bogdáni út | Batthyány tér M H",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "111",
+          "bikesAllowed": true,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "111",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 199
+        },
+        "BKK_3410": {
+          "id": "BKK_3410",
+          "shortName": "41",
+          "description": "Kamaraerdei Ifj. Park | Bécsi út / Vörösvári út",
+          "type": "TRAM",
+          "color": "FFD800",
+          "textColor": "000000",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "41",
+          "bikesAllowed": true,
+          "style": {
+            "color": "FFD800",
+            "icon": {
+              "type": "BOX",
+              "text": "41",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "tram",
+              "color": "FFD800",
+              "secondaryColor": "000000"
+            },
+            "groupId": 3
+          },
+          "sortOrder": 31
+        },
+        "BKK_1870": {
+          "id": "BKK_1870",
+          "shortName": "187",
+          "description": "Kamaraerdő | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "187",
+          "bikesAllowed": true,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "187",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 278
+        },
+        "BKK_0260": {
+          "id": "BKK_0260",
+          "shortName": "26",
+          "description": "Göncz Árpád városkp. M | Nyugati pályaudvar M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "26",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "26",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 116
+        },
+        "BKK_9230": {
+          "id": "BKK_9230",
+          "shortName": "923",
+          "description": "Békásmegyer H | Dél-pesti autóbuszgarázs",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "923",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "923",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 398
+        },
+        "BKK_3490": {
+          "id": "BKK_3490",
+          "shortName": "49",
+          "description": "Kelenföld vasútállomás M | Deák Ferenc tér M",
+          "type": "TRAM",
+          "color": "FFD800",
+          "textColor": "000000",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "49",
+          "bikesAllowed": false,
+          "style": {
+            "color": "FFD800",
+            "icon": {
+              "type": "BOX",
+              "text": "49",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "tram",
+              "color": "FFD800",
+              "secondaryColor": "000000"
+            },
+            "groupId": 3
+          },
+          "sortOrder": 37
+        },
+        "BKK_1070": {
+          "id": "BKK_1070",
+          "shortName": "107",
+          "description": "Infopark - BudaPart | Keleti pályaudvar M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "107",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "107",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 196
+        },
+        "BKK_9070": {
+          "id": "BKK_9070",
+          "shortName": "907",
+          "description": "Örs vezér tere M H | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "907",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "907",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 384
+        },
+        "BKK_Z30": {
+          "id": "BKK_Z30",
+          "shortName": "Z30",
+          "description": "Székesfehérvár | Budapest-Déli",
+          "type": "RAIL",
+          "color": "FFCD28",
+          "textColor": "3C3C3C",
+          "agencyId": "BKK_MAV",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "Z30",
+          "bikesAllowed": false,
+          "style": {
+            "color": "FFCD28",
+            "icon": {
+              "type": "BOX",
+              "text": "Z30",
+              "textColor": "3C3C3C"
+            },
+            "vehicleIcon": {
+              "name": "rail"
+            },
+            "groupId": 8
+          },
+          "sortOrder": 468
+        },
+        "BKK_0530": {
+          "id": "BKK_0530",
+          "shortName": "53",
+          "description": "Mindszenty J. bíboros tér | Újbuda-központ M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "53",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "53",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 146
+        },
+        "BKK_1500": {
+          "id": "BKK_1500",
+          "shortName": "150",
+          "description": "Budatétény vá. (Campona) | Újbuda-központ M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "150",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "150",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 241
+        },
+        "BKK_rjx": {
+          "id": "BKK_rjx",
+          "shortName": "rjx",
+          "description": "München Hbf | Budapest-Keleti",
+          "type": "RAIL",
+          "color": "2E5EA8",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_MAV",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "rjx",
+          "bikesAllowed": false,
+          "style": {
+            "color": "2E5EA8",
+            "icon": {
+              "type": "BOX",
+              "text": "rjx",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "rail"
+            },
+            "groupId": 8
+          },
+          "sortOrder": 473
+        },
+        "BKK_1502": {
+          "id": "BKK_1502",
+          "shortName": "150B",
+          "description": "Budatétény vá. (Campona) | Újbuda-központ M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "150B",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "150B",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 242
+        },
+        "volan_732": {
+          "id": "volan_732",
+          "shortName": "732",
+          "description": "Érd, Bem tér | Budapest, Kelenföld vasútállomás",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "732",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "732",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 806
+        },
+        "BKK_9400": {
+          "id": "BKK_9400",
+          "shortName": "940",
+          "description": "Budaörsi lakótelep | Móricz Zs. körtér M",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "940",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "940",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 407
+        },
+        "volan_731": {
+          "id": "volan_731",
+          "shortName": "731",
+          "description": "Érd, autóbusz-állomás | Budapest, Kelenföld vasútállomás",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "731",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "731",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 805
+        },
+        "BKK_1085": {
+          "id": "BKK_1085",
+          "shortName": "108E",
+          "description": "Újpalota, Nyírpalota út | Gazdagréti tér",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "108E",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "108E",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 197
+        },
+        "volan_736": {
+          "id": "volan_736",
+          "shortName": "736",
+          "description": "Érd, autóbusz-állomás | Érd, Bem tér",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "736",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "736",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 810
+        },
+        "BKK_5200": {
+          "id": "BKK_5200",
+          "shortName": "M2",
+          "description": "Örs vezér tere | Déli pályaudvar",
+          "type": "SUBWAY",
+          "color": "E41F18",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "CIRCLE",
+          "iconDisplayText": "2",
+          "bikesAllowed": false,
+          "style": {
+            "color": "E41F18",
+            "stop": {
+              "colors": [
+                "777777"
+              ],
+              "type": "PRIORITY",
+              "image": "route-icon-M2"
+            },
+            "icon": {
+              "type": "CIRCLE",
+              "text": "2",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "subway"
+            },
+            "groupId": 1
+          },
+          "sortOrder": 1
+        },
+        "volan_735": {
+          "id": "volan_735",
+          "shortName": "735",
+          "description": "Érd, autóbusz-állomás | Budapest, Kelenföld vasútállomás",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "735",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "735",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 809
+        },
+        "volan_734": {
+          "id": "volan_734",
+          "shortName": "734",
+          "description": "Érd, autóbusz-állomás | Érd, Bem tér",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "734",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "734",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 808
+        },
+        "BKK_1880": {
+          "id": "BKK_1880",
+          "shortName": "188",
+          "description": "Budakeszi, Honfoglalás s. | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "188",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "188",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 279
+        },
+        "BKK_0150": {
+          "id": "BKK_0150",
+          "shortName": "15",
+          "description": "Gyöngyösi utca M | Boráros tér H",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "15",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "15",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 102
+        },
+        "BKK_0270": {
+          "id": "BKK_0270",
+          "shortName": "27",
+          "description": "Citadella - Sánc utca | Móricz Zs. körtér M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "27",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "27",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 117
+        },
+        "BKK_0390": {
+          "id": "BKK_0390",
+          "shortName": "39",
+          "description": "Kissvábhegy | Batthyány tér M H",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "39",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "39",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 132
+        },
+        "BKK_S": {
+          "id": "BKK_S",
+          "shortName": "S",
+          "description": "Sebesvonat",
+          "type": "RAIL",
+          "color": "2E5EA8",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_MAV",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "S",
+          "bikesAllowed": false,
+          "style": {
+            "color": "2E5EA8",
+            "icon": {
+              "type": "BOX",
+              "text": "S",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "rail"
+            },
+            "groupId": 8
+          },
+          "sortOrder": 452
+        },
+        "BKK_9081": {
+          "id": "BKK_9081",
+          "shortName": "908A",
+          "description": "Móricz Zsigmond körtér M | Rákoskeresztúr, városkp.",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "908A",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "908A",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 387
+        },
+        "BKK_9080": {
+          "id": "BKK_9080",
+          "shortName": "908",
+          "description": "R.csaba-Újtelep, Tóalmás u. | Móricz Zs. körtér M",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "908",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "908",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 386
+        },
+        "BKK_Z42": {
+          "id": "BKK_Z42",
+          "shortName": "Z42",
+          "description": "Dunaújváros | Kőbánya-Kispest",
+          "type": "RAIL",
+          "color": "FFCD28",
+          "textColor": "3C3C3C",
+          "agencyId": "BKK_MAV",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "Z42",
+          "bikesAllowed": false,
+          "style": {
+            "color": "FFCD28",
+            "icon": {
+              "type": "BOX",
+              "text": "Z42",
+              "textColor": "3C3C3C"
+            },
+            "vehicleIcon": {
+              "name": "rail"
+            },
+            "groupId": 8
+          },
+          "sortOrder": 469
+        },
+        "volan_691": {
+          "id": "volan_691",
+          "shortName": "691",
+          "description": "Szigethalom, autóbusz-állomás | Budapest, Kelenföld vasútállomás",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "691",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "691",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 776
+        },
+        "BKK_2720": {
+          "id": "BKK_2720",
+          "shortName": "272",
+          "description": "Törökbálint, Márta utca | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "272",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "272",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 340
+        },
+        "BKK_1910": {
+          "id": "BKK_1910",
+          "shortName": "191",
+          "description": "Szemlőhegy | Nyugati pályaudvar M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "191",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "191",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 281
+        },
+        "volan_720": {
+          "id": "volan_720",
+          "shortName": "720",
+          "description": "Érd, autóbusz-állomás | Budapest, Kelenföld vasútállomás",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "720",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "720",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 799
+        },
+        "BKK_9410": {
+          "id": "BKK_9410",
+          "shortName": "941",
+          "description": "Budatétény vá. (Campona) | Móricz Zs. körtér M",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "941",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "941",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 408
+        },
+        "volan_725": {
+          "id": "volan_725",
+          "shortName": "725",
+          "description": "Budapest, Kelenföld vasútállomás | Budapest, Kelenföld vasútállomás",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "725",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "725",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 803
+        },
+        "volan_724": {
+          "id": "volan_724",
+          "shortName": "724",
+          "description": "Pusztazámor, autóbusz-forduló | Budapest, Kelenföld vasútállomás",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "724",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "724",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 802
+        },
+        "BKK_2100": {
+          "id": "BKK_2100",
+          "shortName": "210",
+          "description": "Gyöngyösi utca M | Svábhegy",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "210",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "210",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 293
+        },
+        "BKK_1012": {
+          "id": "BKK_1012",
+          "shortName": "101B",
+          "description": "Baross Gábor-telep | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "101B",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "101B",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 189
+        },
+        "volan_689": {
+          "id": "volan_689",
+          "shortName": "689",
+          "description": "Szigethalom, autóbusz-állomás | Budapest, Kelenföld vasútállomás",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "689",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "689",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 774
+        },
+        "volan_722": {
+          "id": "volan_722",
+          "shortName": "722",
+          "description": "Pusztazámor, autóbusz-forduló | Budapest, Kelenföld vasútállomás",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "722",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "722",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 801
+        },
+        "volan_727": {
+          "id": "volan_727",
+          "shortName": "727",
+          "description": "Budapest, Kelenföld vasútállomás | Diósd, Búzavirág utca",
+          "type": "BUS",
+          "color": "F9AB13",
+          "textColor": "000000",
+          "agencyId": "volan_volan",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "727",
+          "bikesAllowed": false,
+          "style": {
+            "color": "F9AB13",
+            "icon": {
+              "type": "BOX",
+              "text": "727",
+              "textColor": "000000"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "F9AB13",
+              "secondaryColor": "000000"
+            },
+            "groupId": 9
+          },
+          "sortOrder": 804
+        },
+        "BKK_0160": {
+          "id": "BKK_0160",
+          "shortName": "16",
+          "description": "Deák Ferenc tér M | Széll Kálmán tér M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "16",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "16",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 103
+        },
+        "BKK_9010": {
+          "id": "BKK_9010",
+          "shortName": "901",
+          "description": "Bécsi út / Vörösvári út | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "901",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "901",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 383
+        },
+        "BKK_9091": {
+          "id": "BKK_9091",
+          "shortName": "909A",
+          "description": "Deák Ferenc tér M | Élessarok",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "909A",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "909A",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 389
+        },
+        "BKK_9090": {
+          "id": "BKK_9090",
+          "shortName": "909",
+          "description": "Kispest, Kossuth tér | Deák Ferenc tér M",
+          "type": "BUS",
+          "color": "000000",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "909",
+          "bikesAllowed": false,
+          "style": {
+            "color": "000000",
+            "icon": {
+              "type": "BOX",
+              "text": "909",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "night-bus",
+              "color": "1E1E1E",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 6
+          },
+          "sortOrder": 388
+        },
+        "BKK_1885": {
+          "id": "BKK_1885",
+          "shortName": "188E",
+          "description": "Budakeszi, Honfoglalás s. | Kelenföld vasútállomás M",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "188E",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "188E",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 280
+        },
+        "BKK_1005": {
+          "id": "BKK_1005",
+          "shortName": "100E",
+          "description": "Liszt Ferenc Airport 2 | Deák F. tér M (City centre)",
+          "type": "BUS",
+          "color": "009EE3",
+          "textColor": "FFFFFF",
+          "agencyId": "BKK_BKK",
+          "iconDisplayType": "BOX",
+          "iconDisplayText": "100E",
+          "bikesAllowed": false,
+          "style": {
+            "color": "009EE3",
+            "icon": {
+              "type": "BOX",
+              "text": "100E",
+              "textColor": "FFFFFF"
+            },
+            "vehicleIcon": {
+              "name": "bus",
+              "color": "009EE3",
+              "secondaryColor": "FFFFFF"
+            },
+            "groupId": 5
+          },
+          "sortOrder": 188
+        }
+      },
+      "stops": {
+        "BKK_CS072934": {
+          "id": "BKK_CS072934",
+          "vertex": "BKK:BKK_CS072934",
+          "lat": 47.489698,
+          "lon": 19.047151,
+          "name": "Rudas Gyógyfürdő",
+          "localityName": "1013",
+          "code": "CS072934",
+          "direction": "",
+          "description": "eez`HadgsBLLHTBZCXIROLQBg@AGAeDw@OIKQEW?YDWFSJSNIp@OJALDtC~A",
+          "locationType": 1,
+          "locationSubType": "stop-area",
+          "wheelchairBoarding": false,
+          "routeIds": [
+            "BKK_F1441",
+            "BKK_F3180",
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3410",
+            "BKK_3470",
+            "BKK_3490",
+            "BKK_3560",
+            "BKK_3561",
+            "BKK_F3561",
+            "BKK_0070",
+            "BKK_F0070",
+            "BKK_OP19",
+            "BKK_1070",
+            "BKK_9070",
+            "BKK_9730",
+            "BKK_9731"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800",
+              "000000",
+              "009EE3"
+            ]
+          }
+        },
+        "BKK_CS067589": {
+          "id": "BKK_CS067589",
+          "vertex": "BKK:BKK_CS067589",
+          "lat": 47.511875,
+          "lon": 19.039126,
+          "name": "Bem József tér",
+          "localityName": "1027",
+          "code": "CS067589",
+          "direction": "",
+          "description": "oo~`HamesBDX?ZGVMPQFQAOMgD}EKUCW@YHWLWLONEPBz@\\LJHN|AtE",
+          "locationType": 1,
+          "locationSubType": "stop-area",
+          "wheelchairBoarding": false,
+          "routeIds": [
+            "BKK_F1441",
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3410",
+            "BKK_OP19",
+            "BKK_9600"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800",
+              "000000"
+            ]
+          }
+        },
+        "BKK_007967": {
+          "id": "BKK_007967",
+          "vertex": "BKK:BKK_007967",
+          "lat": 47.465755,
+          "lon": 19.021871,
+          "name": "Kelenföld vasútállomás M",
+          "localityName": "1115",
+          "code": "007967",
+          "direction": "",
+          "description": "507653",
+          "locationType": 0,
+          "parentStationId": "BKK_CS007896",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3490",
+            "BKK_F3490"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800"
+            ]
+          }
+        },
+        "BKK_069093": {
+          "id": "BKK_069093",
+          "vertex": "BKK:BKK_069093",
+          "lat": 47.511776,
+          "lon": 19.039296,
+          "name": "Bem József tér",
+          "localityName": "1027",
+          "code": "069093",
+          "direction": "-176",
+          "description": "625661",
+          "locationType": 0,
+          "parentStationId": "BKK_CS067589",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_F1441",
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3410"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800"
+            ]
+          }
+        },
+        "BKK_CS022814": {
+          "id": "BKK_CS022814",
+          "vertex": "BKK:BKK_CS022814",
+          "lat": 47.47747,
+          "lon": 19.046937,
+          "name": "Móricz Zsigmond körtér",
+          "localityName": "1114",
+          "code": "CS022814",
+          "direction": "",
+          "description": "ivw`HmbgsB?TCTIP_I`MOLQBQGMQIY?[rAsSBSp@iCBGpBeFJQNIP@LHLPDV`A~N?@F`A",
+          "locationType": 1,
+          "locationSubType": "stop-area",
+          "wheelchairBoarding": false,
+          "routeIds": [
+            "BKK_5400",
+            "BKK_3060",
+            "BKK_F1441",
+            "BKK_3170",
+            "BKK_F3180",
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3410",
+            "BKK_3470",
+            "BKK_F3470",
+            "BKK_3480",
+            "BKK_3490",
+            "BKK_F3490",
+            "BKK_3560",
+            "BKK_3561",
+            "BKK_F3561",
+            "BKK_3610",
+            "BKK_VP06",
+            "BKK_0070",
+            "BKK_F0070",
+            "BKK_OP19",
+            "BKK_0270",
+            "BKK_0330",
+            "BKK_0331",
+            "BKK_0580",
+            "BKK_1140",
+            "BKK_2130",
+            "BKK_2140",
+            "BKK_2400",
+            "BKK_9070",
+            "BKK_9080",
+            "BKK_9081",
+            "BKK_9180",
+            "BKK_9400",
+            "BKK_9410",
+            "BKK_9600",
+            "BKK_9720",
+            "BKK_9722",
+            "BKK_9730",
+            "BKK_9731"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800",
+              "4CA22F",
+              "000000",
+              "009EE3"
+            ],
+            "type": "PRIORITY",
+            "image": "stop-icon-M4"
+          }
+        },
+        "BKK_F02181": {
+          "id": "BKK_F02181",
+          "vertex": "BKK:BKK_F02181",
+          "lat": 47.47499,
+          "lon": 19.039382,
+          "name": "Kosztolányi Dezső tér",
+          "localityName": "1114",
+          "code": "F02181",
+          "direction": "-118",
+          "description": "5645",
+          "locationType": 0,
+          "parentStationId": "BKK_CSF02177",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3480",
+            "BKK_3490",
+            "BKK_F3490",
+            "BKK_0070",
+            "BKK_F0070",
+            "BKK_OP19",
+            "BKK_0580",
+            "BKK_1140",
+            "BKK_1530",
+            "BKK_2130",
+            "BKK_2140",
+            "BKK_9070",
+            "BKK_9080",
+            "BKK_9081",
+            "BKK_9180",
+            "BKK_9400",
+            "BKK_9410",
+            "BKK_9720",
+            "BKK_9722"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800",
+              "000000",
+              "009EE3"
+            ]
+          }
+        },
+        "BKK_009676": {
+          "id": "BKK_009676",
+          "vertex": "BKK:BKK_009676",
+          "lat": 47.497359,
+          "lon": 19.041594,
+          "name": "Clark Ádám tér",
+          "localityName": "1013",
+          "code": "009676",
+          "direction": "156",
+          "description": "510963",
+          "locationType": 0,
+          "parentStationId": "BKK_CS049785",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_F1441",
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3410"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800"
+            ]
+          }
+        },
+        "BKK_F02040": {
+          "id": "BKK_F02040",
+          "vertex": "BKK:BKK_F02040",
+          "lat": 47.470851,
+          "lon": 19.029195,
+          "name": "Csóka utca (Karinthy Színház)",
+          "localityName": "1115",
+          "code": "F02040",
+          "direction": "53",
+          "description": "5363",
+          "locationType": 0,
+          "parentStationId": "BKK_CSF02040",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3470",
+            "BKK_3480",
+            "BKK_3490",
+            "BKK_F3490"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800"
+            ]
+          }
+        },
+        "BKK_F02184": {
+          "id": "BKK_F02184",
+          "vertex": "BKK:BKK_F02184",
+          "lat": 47.475179,
+          "lon": 19.040191,
+          "name": "Kosztolányi Dezső tér",
+          "localityName": "1114",
+          "code": "F02184",
+          "direction": "65",
+          "description": "5651",
+          "locationType": 0,
+          "parentStationId": "BKK_CSF02177",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3470",
+            "BKK_3480",
+            "BKK_3490",
+            "BKK_F3490",
+            "BKK_0070",
+            "BKK_F0070",
+            "BKK_0580",
+            "BKK_1140",
+            "BKK_2130",
+            "BKK_2140",
+            "BKK_9070",
+            "BKK_9080",
+            "BKK_9400",
+            "BKK_9410",
+            "BKK_9720"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800",
+              "000000",
+              "009EE3"
+            ]
+          }
+        },
+        "BKK_F02042": {
+          "id": "BKK_F02042",
+          "vertex": "BKK:BKK_F02042",
+          "lat": 47.470698,
+          "lon": 19.028585,
+          "name": "Csóka utca (Karinthy Színház)",
+          "localityName": "1115",
+          "code": "F02042",
+          "direction": "-123",
+          "description": "5367",
+          "locationType": 0,
+          "parentStationId": "BKK_CSF02040",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3480",
+            "BKK_3490",
+            "BKK_F3490"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800"
+            ]
+          }
+        },
+        "BKK_CS007896": {
+          "id": "BKK_CS007896",
+          "vertex": "BKK:BKK_CS007896",
+          "lat": 47.464543,
+          "lon": 19.020661,
+          "name": "Kelenföld vasútállomás",
+          "localityName": "1115",
+          "code": "CS007896",
+          "direction": "",
+          "description": "mdu`HcnbsBNJHPDX?VgCdYCRQj@MTaCfCOJO?MEKMISyFeZCW@WFULOpHwFNGP@bF`B",
+          "locationType": 1,
+          "locationSubType": "stop-area",
+          "wheelchairBoarding": false,
+          "routeIds": [
+            "BKK_5400",
+            "BKK_3010",
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3490",
+            "BKK_F3490",
+            "BKK_0085",
+            "BKK_OP19",
+            "BKK_0400",
+            "BKK_0402",
+            "BKK_0405",
+            "BKK_0530",
+            "BKK_0580",
+            "BKK_0870",
+            "BKK_0871",
+            "BKK_0880",
+            "BKK_0881",
+            "BKK_1012",
+            "BKK_1015",
+            "BKK_1085",
+            "BKK_1410",
+            "BKK_1500",
+            "BKK_1502",
+            "BKK_1530",
+            "BKK_1540",
+            "BKK_1720",
+            "BKK_1730",
+            "BKK_1870",
+            "BKK_1880",
+            "BKK_1885",
+            "BKK_2500",
+            "BKK_2502",
+            "BKK_2510",
+            "BKK_2511",
+            "BKK_2515",
+            "BKK_2720",
+            "BKK_9010",
+            "BKK_9070",
+            "BKK_9180",
+            "BKK_9400",
+            "BKK_9720",
+            "BKK_9722",
+            "BKK_EC",
+            "BKK_EN",
+            "BKK_G10",
+            "BKK_G40",
+            "BKK_G43",
+            "BKK_G44",
+            "BKK_IC",
+            "BKK_S",
+            "BKK_S10",
+            "BKK_S12",
+            "BKK_S30",
+            "BKK_S36",
+            "BKK_S40",
+            "BKK_S42",
+            "BKK_Sz",
+            "BKK_Z30",
+            "BKK_Z42",
+            "BKK_rjx",
+            "volan_689",
+            "volan_691",
+            "volan_710",
+            "volan_712",
+            "volan_715",
+            "volan_720",
+            "volan_722",
+            "volan_724",
+            "volan_725",
+            "volan_727",
+            "volan_731",
+            "volan_732",
+            "volan_734",
+            "volan_735",
+            "volan_736",
+            "volan_760",
+            "volan_762",
+            "volan_763",
+            "volan_764",
+            "volan_767",
+            "volan_770",
+            "volan_773",
+            "volan_774",
+            "volan_775",
+            "volan_777",
+            "volan_779",
+            "volan_798",
+            "volan_799",
+            "volan_V080A"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "000000"
+            ],
+            "type": "PRIORITY",
+            "image": "stop-icon-M4"
+          }
+        },
+        "BKK_CSF02040": {
+          "id": "BKK_CSF02040",
+          "vertex": "BKK:BKK_CSF02040",
+          "lat": 47.470759,
+          "lon": 19.02886,
+          "name": "Csóka utca (Karinthy Színház)",
+          "localityName": "1115",
+          "code": "CSF02040",
+          "direction": "",
+          "description": "oqv`H_pcsBA^IZGHOLQBQEMQGYWcCAWDWHSLKPCNDRJJJFPDTHjB",
+          "locationType": 1,
+          "locationSubType": "stop-area",
+          "wheelchairBoarding": false,
+          "routeIds": [
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3470",
+            "BKK_3480",
+            "BKK_3490",
+            "BKK_F3490",
+            "BKK_OP19",
+            "BKK_9180"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800",
+              "000000"
+            ]
+          }
+        },
+        "BKK_CS009412": {
+          "id": "BKK_CS009412",
+          "vertex": "BKK:BKK_CS009412",
+          "lat": 47.472774,
+          "lon": 19.033929,
+          "name": "Karolina út",
+          "localityName": "1115",
+          "code": "CS009412",
+          "direction": "",
+          "description": "}vv`H}odsBJRFT?XGVKRMHyFvAO@OGKO}CoGI[?]ZgEDWJQNIP?NHzJ~J",
+          "locationType": 1,
+          "locationSubType": "stop-area",
+          "wheelchairBoarding": false,
+          "routeIds": [
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3470",
+            "BKK_3480",
+            "BKK_3490",
+            "BKK_F3490",
+            "BKK_0070",
+            "BKK_F0070",
+            "BKK_OP19",
+            "BKK_0580",
+            "BKK_1140",
+            "BKK_1530",
+            "BKK_2130",
+            "BKK_2140",
+            "BKK_9070",
+            "BKK_9080",
+            "BKK_9180",
+            "BKK_9400",
+            "BKK_9410",
+            "BKK_9720"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800",
+              "000000",
+              "009EE3"
+            ]
+          }
+        },
+        "BKK_CSF02149": {
+          "id": "BKK_CSF02149",
+          "vertex": "BKK:BKK_CSF02149",
+          "lat": 47.480076,
+          "lon": 19.051527,
+          "name": "Gárdonyi tér",
+          "localityName": "1111",
+          "code": "CSF02149",
+          "direction": "",
+          "description": "cjx`Hq_hsBNNHV?ZCXKROJS@iB[UOiAaBIUC[BYHULOPCPDpD|B",
+          "locationType": 1,
+          "locationSubType": "stop-area",
+          "wheelchairBoarding": false,
+          "routeIds": [
+            "BKK_F1441",
+            "BKK_F3180",
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3410",
+            "BKK_3470",
+            "BKK_F3470",
+            "BKK_3480",
+            "BKK_3490",
+            "BKK_F3490",
+            "BKK_3560",
+            "BKK_3561",
+            "BKK_F3561",
+            "BKK_0070",
+            "BKK_F0070",
+            "BKK_OP19",
+            "BKK_9070",
+            "BKK_9730",
+            "BKK_9731"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800",
+              "000000",
+              "009EE3"
+            ]
+          }
+        },
+        "BKK_F02046": {
+          "id": "BKK_F02046",
+          "vertex": "BKK:BKK_F02046",
+          "lat": 47.472838,
+          "lon": 19.033676,
+          "name": "Karolina út",
+          "localityName": "1115",
+          "code": "F02046",
+          "direction": "57",
+          "description": "5375",
+          "locationType": 0,
+          "parentStationId": "BKK_CS009412",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3470",
+            "BKK_3480",
+            "BKK_3490",
+            "BKK_F3490"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800"
+            ]
+          }
+        },
+        "BKK_F02047": {
+          "id": "BKK_F02047",
+          "vertex": "BKK:BKK_F02047",
+          "lat": 47.472696,
+          "lon": 19.033201,
+          "name": "Karolina út",
+          "localityName": "1115",
+          "code": "F02047",
+          "direction": "-122",
+          "description": "5377",
+          "locationType": 0,
+          "parentStationId": "BKK_CS009412",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3480",
+            "BKK_3490",
+            "BKK_F3490"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800"
+            ]
+          }
+        },
+        "BKK_CS089515": {
+          "id": "BKK_CS089515",
+          "vertex": "BKK:BKK_CS089515",
+          "lat": 47.489468,
+          "lon": 19.061682,
+          "name": "Kálvin tér",
+          "localityName": "1092",
+          "code": "CS089515",
+          "direction": "",
+          "description": "scz`HeojsBNINANFLNFT@X]`REZKTQJ{GjAS?OKKUwAsFEU?WDUJQpK{L",
+          "locationType": 1,
+          "locationSubType": "stop-area",
+          "wheelchairBoarding": false,
+          "routeIds": [
+            "BKK_5300",
+            "BKK_5400",
+            "BKK_3470",
+            "BKK_F3470",
+            "BKK_3480",
+            "BKK_3490",
+            "BKK_F3490",
+            "BKK_4720",
+            "BKK_F4720",
+            "BKK_4830",
+            "BKK_0090",
+            "BKK_0150",
+            "BKK_1005",
+            "BKK_2235",
+            "BKK_9090",
+            "BKK_9091",
+            "BKK_9140",
+            "BKK_9141",
+            "BKK_9340",
+            "BKK_9500",
+            "BKK_9501",
+            "BKK_9790",
+            "BKK_9791"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "000000"
+            ],
+            "type": "PRIORITY",
+            "image": "stop-icon-M3"
+          }
+        },
+        "BKK_CSF00065": {
+          "id": "BKK_CSF00065",
+          "vertex": "BKK:BKK_CSF00065",
+          "lat": 47.506412,
+          "lon": 19.038739,
+          "name": "Batthyány tér",
+          "localityName": "1011",
+          "code": "CSF00065",
+          "direction": "",
+          "description": "ql}`HqtesBNJJTBXAZy@zFIRKNoH`GQFSCOMIUC[AyN@WHUJMPGxGc@N@rA`@",
+          "locationType": 1,
+          "locationSubType": "stop-area",
+          "wheelchairBoarding": false,
+          "routeIds": [
+            "BKK_5200",
+            "BKK_H5",
+            "BKK_F1441",
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3410",
+            "BKK_0110",
+            "BKK_OP19",
+            "BKK_0390",
+            "BKK_1110",
+            "BKK_9900"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800",
+              "E41F18",
+              "000000",
+              "009EE3",
+              "8A236C"
+            ],
+            "type": "PRIORITY",
+            "image": "stop-icon-M2"
+          }
+        },
+        "BKK_F02202": {
+          "id": "BKK_F02202",
+          "vertex": "BKK:BKK_F02202",
+          "lat": 47.477374,
+          "lon": 19.046161,
+          "name": "Móricz Zsigmond körtér M",
+          "localityName": "1114",
+          "code": "F02202",
+          "direction": "-114",
+          "description": "5687",
+          "locationType": 0,
+          "parentStationId": "BKK_CS022814",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3410",
+            "BKK_3480",
+            "BKK_3490",
+            "BKK_F3490",
+            "BKK_3561",
+            "BKK_0070",
+            "BKK_F0070",
+            "BKK_1140",
+            "BKK_2130",
+            "BKK_2140"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800",
+              "009EE3"
+            ]
+          }
+        },
+        "BKK_F02148": {
+          "id": "BKK_F02148",
+          "vertex": "BKK:BKK_F02148",
+          "lat": 47.479991,
+          "lon": 19.051428,
+          "name": "Gárdonyi tér",
+          "localityName": "1111",
+          "code": "F02148",
+          "direction": "-153",
+          "description": "5579",
+          "locationType": 0,
+          "parentStationId": "BKK_CSF02149",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_F1441",
+            "BKK_F3180",
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3410",
+            "BKK_3470",
+            "BKK_F3470",
+            "BKK_3480",
+            "BKK_3490",
+            "BKK_F3490",
+            "BKK_3560",
+            "BKK_3561",
+            "BKK_F3561",
+            "BKK_0070",
+            "BKK_F0070",
+            "BKK_OP19",
+            "BKK_9070",
+            "BKK_9730",
+            "BKK_9731"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800",
+              "000000",
+              "009EE3"
+            ]
+          }
+        },
+        "BKK_F02203": {
+          "id": "BKK_F02203",
+          "vertex": "BKK:BKK_F02203",
+          "lat": 47.477491,
+          "lon": 19.046864,
+          "name": "Móricz Zsigmond körtér M",
+          "localityName": "1114",
+          "code": "F02203",
+          "direction": "75",
+          "description": "5689",
+          "locationType": 0,
+          "parentStationId": "BKK_CS022814",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3470",
+            "BKK_3480",
+            "BKK_3490",
+            "BKK_F3490",
+            "BKK_0070",
+            "BKK_F0070"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800",
+              "009EE3"
+            ]
+          }
+        },
+        "BKK_F02149": {
+          "id": "BKK_F02149",
+          "vertex": "BKK:BKK_F02149",
+          "lat": 47.480522,
+          "lon": 19.051932,
+          "name": "Gárdonyi tér",
+          "localityName": "1111",
+          "code": "F02149",
+          "direction": "25",
+          "description": "5581",
+          "locationType": 0,
+          "parentStationId": "BKK_CSF02149",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_F3180",
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3410",
+            "BKK_3470",
+            "BKK_F3470",
+            "BKK_3480",
+            "BKK_3490",
+            "BKK_F3490",
+            "BKK_3560",
+            "BKK_3561",
+            "BKK_F3561",
+            "BKK_0070",
+            "BKK_F0070",
+            "BKK_9070",
+            "BKK_9730"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800",
+              "000000",
+              "009EE3"
+            ]
+          }
+        },
+        "BKK_F00107": {
+          "id": "BKK_F00107",
+          "vertex": "BKK:BKK_F00107",
+          "lat": 47.493186,
+          "lon": 19.044315,
+          "name": "Várkert Bazár",
+          "localityName": "1013",
+          "code": "F00107",
+          "direction": "151",
+          "description": "1509",
+          "locationType": 0,
+          "parentStationId": "BKK_CSF00037",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_F1441",
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3410"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800"
+            ]
+          }
+        },
+        "BKK_F00236": {
+          "id": "BKK_F00236",
+          "vertex": "BKK:BKK_F00236",
+          "lat": 47.515041,
+          "lon": 19.038937,
+          "name": "Margit híd, budai hídfő H",
+          "localityName": "1023",
+          "code": "F00236",
+          "direction": "99",
+          "description": "1767",
+          "locationType": 0,
+          "parentStationId": "BKK_CSF00234",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_F1441",
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3410"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800"
+            ]
+          }
+        },
+        "BKK_F01005": {
+          "id": "BKK_F01005",
+          "vertex": "BKK:BKK_F01005",
+          "lat": 47.489219,
+          "lon": 19.061248,
+          "name": "Kálvin tér M",
+          "localityName": "1092",
+          "code": "F01005",
+          "direction": "-153",
+          "description": "3301",
+          "locationType": 0,
+          "parentStationId": "BKK_CS089515",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_3470",
+            "BKK_F3470",
+            "BKK_3480",
+            "BKK_3490",
+            "BKK_F3490"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800"
+            ]
+          }
+        },
+        "BKK_CS044178": {
+          "id": "BKK_CS044178",
+          "vertex": "BKK:BKK_CS044178",
+          "lat": 47.468913,
+          "lon": 19.024636,
+          "name": "Szent Gellért-templom",
+          "localityName": "1115",
+          "code": "CS044178",
+          "direction": "",
+          "description": "edv`H{qbsB?XEVKROHO@OGMQsBgFGU_@sDA[DYLSNIP?NHLRhCrIDRHfA",
+          "locationType": 1,
+          "locationSubType": "stop-area",
+          "wheelchairBoarding": false,
+          "routeIds": [
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3490",
+            "BKK_F3490",
+            "BKK_OP19",
+            "BKK_9180"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800",
+              "000000"
+            ]
+          }
+        },
+        "BKK_CS044117": {
+          "id": "BKK_CS044117",
+          "vertex": "BKK:BKK_CS044117",
+          "lat": 47.482973,
+          "lon": 19.053804,
+          "name": "Szent Gellért tér - Műegyetem",
+          "localityName": "1111",
+          "code": "CS044117",
+          "direction": "",
+          "description": "qzx`H}ehsBAZGXMPQFQC}DgBOQw@yAISa@_CC[D[JUtCkDNKNAdAHPFLRFZz@`N",
+          "locationType": 1,
+          "locationSubType": "stop-area",
+          "wheelchairBoarding": false,
+          "routeIds": [
+            "BKK_5400",
+            "BKK_F1441",
+            "BKK_F3180",
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3410",
+            "BKK_3470",
+            "BKK_F3470",
+            "BKK_3480",
+            "BKK_3490",
+            "BKK_F3490",
+            "BKK_3560",
+            "BKK_3561",
+            "BKK_F3561",
+            "BKK_0070",
+            "BKK_F0070",
+            "BKK_OP19",
+            "BKK_1070",
+            "BKK_1335",
+            "BKK_F1335",
+            "BKK_9070",
+            "BKK_9730",
+            "BKK_9731"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800",
+              "4CA22F",
+              "000000",
+              "009EE3"
+            ],
+            "type": "PRIORITY",
+            "image": "stop-icon-M4"
+          }
+        },
+        "BKK_072935": {
+          "id": "BKK_072935",
+          "vertex": "BKK:BKK_072935",
+          "lat": 47.489824,
+          "lon": 19.047383,
+          "name": "Rudas Gyógyfürdő",
+          "localityName": "1013",
+          "code": "072935",
+          "direction": "143",
+          "description": "633307",
+          "locationType": 0,
+          "parentStationId": "BKK_CS072934",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_F1441",
+            "BKK_F3180",
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3410",
+            "BKK_3470",
+            "BKK_3490",
+            "BKK_3560",
+            "BKK_3561",
+            "BKK_F3561"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800"
+            ]
+          }
+        },
+        "BKK_F00051": {
+          "id": "BKK_F00051",
+          "vertex": "BKK:BKK_F00051",
+          "lat": 47.50226,
+          "lon": 19.039815,
+          "name": "Halász utca",
+          "localityName": "1011",
+          "code": "F00051",
+          "direction": "172",
+          "description": "1401",
+          "locationType": 0,
+          "parentStationId": "BKK_CSF00053",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_F1441",
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3410"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800"
+            ]
+          }
+        },
+        "BKK_008750": {
+          "id": "BKK_008750",
+          "vertex": "BKK:BKK_008750",
+          "lat": 47.505696,
+          "lon": 19.039323,
+          "name": "Batthyány tér M+H",
+          "localityName": "1011",
+          "code": "008750",
+          "direction": "-179",
+          "description": "509167",
+          "locationType": 0,
+          "parentStationId": "BKK_CSF00065",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_F1441",
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3410"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800"
+            ]
+          }
+        },
+        "BKK_F02194": {
+          "id": "BKK_F02194",
+          "vertex": "BKK:BKK_F02194",
+          "lat": 47.477248,
+          "lon": 19.047328,
+          "name": "Móricz Zsigmond körtér M",
+          "localityName": "1114",
+          "code": "F02194",
+          "direction": "5",
+          "description": "5671",
+          "locationType": 0,
+          "parentStationId": "BKK_CS022814",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_3170",
+            "BKK_F3180",
+            "BKK_3410",
+            "BKK_3470",
+            "BKK_F3470",
+            "BKK_3480",
+            "BKK_3560",
+            "BKK_3561",
+            "BKK_F3561",
+            "BKK_3610"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800"
+            ]
+          }
+        },
+        "BKK_CSF00053": {
+          "id": "BKK_CSF00053",
+          "vertex": "BKK:BKK_CSF00053",
+          "lat": 47.502064,
+          "lon": 19.039658,
+          "name": "Halász utca",
+          "localityName": "1011",
+          "code": "CSF00053",
+          "direction": "",
+          "description": "ss|`H_qesBCVGTKNODO?OIgCqCKSEU?YDWHQNKdCs@NALDLLFRBVBfE",
+          "locationType": 1,
+          "locationSubType": "stop-area",
+          "wheelchairBoarding": false,
+          "routeIds": [
+            "BKK_F1441",
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3410",
+            "BKK_OP19",
+            "BKK_9900"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800",
+              "000000"
+            ]
+          }
+        },
+        "BKK_008590": {
+          "id": "BKK_008590",
+          "vertex": "BKK:BKK_008590",
+          "lat": 47.483337,
+          "lon": 19.053086,
+          "name": "Szent Gellért tér - Műegyetem M",
+          "localityName": "1111",
+          "code": "008590",
+          "direction": "-159",
+          "description": "508861",
+          "locationType": 0,
+          "parentStationId": "BKK_CS044117",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_F1441",
+            "BKK_F3180",
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3410",
+            "BKK_3470",
+            "BKK_F3470",
+            "BKK_3480",
+            "BKK_3490",
+            "BKK_F3490",
+            "BKK_3560",
+            "BKK_3561",
+            "BKK_F3561"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800"
+            ]
+          }
+        },
+        "BKK_CS049785": {
+          "id": "BKK_CS049785",
+          "vertex": "BKK:BKK_CS049785",
+          "lat": 47.498123,
+          "lon": 19.04051,
+          "name": "Clark Ádám tér",
+          "localityName": "1013",
+          "code": "CS049785",
+          "direction": "",
+          "description": "uy{`HacfsBR@NLHVBZCZkBfJITOLQBoAEIAiEcAOKKSEW?[FWLQlIsGNGz@I",
+          "locationType": 1,
+          "locationSubType": "stop-area",
+          "wheelchairBoarding": false,
+          "routeIds": [
+            "BKK_F1441",
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3410",
+            "BKK_0160",
+            "BKK_OP19",
+            "BKK_1050",
+            "BKK_1780",
+            "BKK_2100",
+            "BKK_2102",
+            "BKK_2160",
+            "BKK_9160",
+            "BKK_9161",
+            "BKK_9900"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800",
+              "000000",
+              "009EE3"
+            ]
+          }
+        },
+        "BKK_008591": {
+          "id": "BKK_008591",
+          "vertex": "BKK:BKK_008591",
+          "lat": 47.483616,
+          "lon": 19.053537,
+          "name": "Szent Gellért tér - Műegyetem M",
+          "localityName": "1111",
+          "code": "008591",
+          "direction": "34",
+          "description": "508863",
+          "locationType": 0,
+          "parentStationId": "BKK_CS044117",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_F3180",
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3410",
+            "BKK_3470",
+            "BKK_F3470",
+            "BKK_3480",
+            "BKK_3490",
+            "BKK_F3490",
+            "BKK_3560",
+            "BKK_3561",
+            "BKK_F3561"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800"
+            ]
+          }
+        },
+        "BKK_CSF02177": {
+          "id": "BKK_CSF02177",
+          "vertex": "BKK:BKK_CSF02177",
+          "lat": 47.475308,
+          "lon": 19.040661,
+          "name": "Kosztolányi Dezső tér",
+          "localityName": "1114",
+          "code": "CSF02177",
+          "direction": "",
+          "description": "olw`H}efsBNLJVBZE~RAVITMLQDOCMK_DyEIQCUu@eO@YFWJQPGP@xE|A",
+          "locationType": 1,
+          "locationSubType": "stop-area",
+          "wheelchairBoarding": false,
+          "routeIds": [
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3470",
+            "BKK_3480",
+            "BKK_3490",
+            "BKK_F3490",
+            "BKK_0070",
+            "BKK_F0070",
+            "BKK_OP19",
+            "BKK_0530",
+            "BKK_0580",
+            "BKK_1140",
+            "BKK_1500",
+            "BKK_1502",
+            "BKK_1530",
+            "BKK_1540",
+            "BKK_2120",
+            "BKK_2121",
+            "BKK_2122",
+            "BKK_2130",
+            "BKK_2140",
+            "BKK_2400",
+            "BKK_9070",
+            "BKK_9080",
+            "BKK_9081",
+            "BKK_9180",
+            "BKK_9400",
+            "BKK_9410",
+            "BKK_9720",
+            "BKK_9722"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800",
+              "000000",
+              "009EE3"
+            ]
+          }
+        },
+        "BKK_F02038": {
+          "id": "BKK_F02038",
+          "vertex": "BKK:BKK_F02038",
+          "lat": 47.468566,
+          "lon": 19.023744,
+          "name": "Szent Gellért-templom",
+          "localityName": "1115",
+          "code": "F02038",
+          "direction": "-123",
+          "description": "5359",
+          "locationType": 0,
+          "parentStationId": "BKK_CS044178",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3490",
+            "BKK_F3490"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800"
+            ]
+          }
+        },
+        "BKK_F02039": {
+          "id": "BKK_F02039",
+          "vertex": "BKK:BKK_F02039",
+          "lat": 47.46862,
+          "lon": 19.024102,
+          "name": "Szent Gellért-templom",
+          "localityName": "1115",
+          "code": "F02039",
+          "direction": "57",
+          "description": "5361",
+          "locationType": 0,
+          "parentStationId": "BKK_CS044178",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3490",
+            "BKK_F3490"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800"
+            ]
+          }
+        },
+        "BKK_008593": {
+          "id": "BKK_008593",
+          "vertex": "BKK:BKK_008593",
+          "lat": 47.476836,
+          "lon": 19.047188,
+          "name": "Móricz Zsigmond körtér M",
+          "localityName": "1114",
+          "code": "008593",
+          "direction": "-174",
+          "description": "508867",
+          "locationType": 0,
+          "parentStationId": "BKK_CS022814",
+          "type": "TRAM",
+          "wheelchairBoarding": true,
+          "routeIds": [
+            "BKK_F1441",
+            "BKK_3170",
+            "BKK_F3180",
+            "BKK_3410",
+            "BKK_3470",
+            "BKK_F3470",
+            "BKK_3480",
+            "BKK_3560",
+            "BKK_9730",
+            "BKK_9731"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800",
+              "000000"
+            ]
+          }
+        },
+        "BKK_CSF00037": {
+          "id": "BKK_CSF00037",
+          "vertex": "BKK:BKK_CSF00037",
+          "lat": 47.493422,
+          "lon": 19.043754,
+          "name": "Várkert Bazár",
+          "localityName": "1013",
+          "code": "CSF00037",
+          "direction": "",
+          "description": "q}z`H}jfsBAVGTKPOFO?sCi@OIKQEW?YBW~@}CJSLKdA[RAPJLRDZLfF",
+          "locationType": 1,
+          "locationSubType": "stop-area",
+          "wheelchairBoarding": false,
+          "routeIds": [
+            "BKK_F1441",
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3410",
+            "BKK_OP19"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800"
+            ]
+          }
+        },
+        "BKK_CSF00234": {
+          "id": "BKK_CSF00234",
+          "vertex": "BKK:BKK_CSF00234",
+          "lat": 47.515033,
+          "lon": 19.038035,
+          "name": "Margit híd, budai hídfő",
+          "localityName": "1023",
+          "code": "CSF00234",
+          "direction": "",
+          "description": "wc_aHsqesBNNFX@\\u@`QCTIPSZKJQDOEMMISiFgVCU@WDUJQLGP?vBZHBzDlB",
+          "locationType": 1,
+          "locationSubType": "stop-area",
+          "wheelchairBoarding": false,
+          "routeIds": [
+            "BKK_H5",
+            "BKK_3040",
+            "BKK_3060",
+            "BKK_F1441",
+            "BKK_3170",
+            "BKK_3190",
+            "BKK_F3190",
+            "BKK_3410",
+            "BKK_VP06",
+            "BKK_0090",
+            "BKK_OP19",
+            "BKK_0260",
+            "BKK_0910",
+            "BKK_1910",
+            "BKK_2910",
+            "BKK_9230",
+            "BKK_9312",
+            "BKK_9340",
+            "BKK_9600"
+          ],
+          "stopColorType": "BUS",
+          "style": {
+            "colors": [
+              "FFD800",
+              "000000",
+              "009EE3",
+              "8A236C"
+            ],
+            "image": "stop-icon-H5"
+          }
+        }
+      },
+      "trips": {
+        "BKK_C93072553": {
+          "id": "BKK_C93072553",
+          "routeId": "BKK_3490",
+          "shapeId": "BKK_C93072553",
+          "blockId": "C93072_3490_7_37",
+          "tripHeadsign": "Kelenföld vasútállomás M",
+          "serviceId": "BKK_C93072AHPNR-0011",
+          "directionId": "0",
+          "bikesAllowed": false,
+          "wheelchairAccessible": false
+        },
+        "BKK_C93072549": {
+          "id": "BKK_C93072549",
+          "routeId": "BKK_3490",
+          "shapeId": "BKK_C93072549",
+          "blockId": "C93072_3490_41_27",
+          "tripHeadsign": "Kelenföld vasútállomás M",
+          "serviceId": "BKK_C93072AHPNR-0011",
+          "directionId": "0",
+          "bikesAllowed": false,
+          "wheelchairAccessible": false
+        }
+      },
+      "alerts": {
+        "BKK_bkkinfo-133960": {
+          "id": "BKK_bkkinfo-133960",
+          "start": 1765486980,
+          "timestamp": 1765487951,
+          "modifiedTime": 1765487322,
+          "stopIds": [],
+          "routeIds": [
+            "BKK_3190",
+            "BKK_3410",
+            "BKK_3470",
+            "BKK_3490",
+            "BKK_3561"
+          ],
+          "url": {
+            "translations": {
+              "en": "https://m.bkkinfo.hu/zavarok/133960",
+              "hu": "https://m.bkkinfo.hu/zavarok/133960"
+            },
+            "someTranslation": "https://m.bkkinfo.hu/zavarok/133960"
+          },
+          "header": {
+            "translations": {
+              "en": "replacement bus service between Kelenföld vasútállomás M and Szent Gellért tér - Műegyetem M",
+              "hu": "autóbuszos pótlás Kelenföld vasútállomás M és a Szent Gellért tér - Műegyetem M között"
+            },
+            "someTranslation": "replacement bus service between Kelenföld vasútállomás M and Szent Gellért tér - Műegyetem M"
+          },
+          "description": {
+            "translations": {
+              "en": "\u003Cul\u003E\u003Cli\u003ETram \u003Cstrong\u003E19\u003C/strong\u003E and \u003Cstrong\u003E49\u003C/strong\u003E does not operate between \u003Ci\u003EKelenföld vasútállomás M\u003C/i\u003E and \u003Ci\u003ESzent Gellért tér - Műegyetem M\u003C/i\u003E, please use replacement bus service on the affected route.\u003C/li\u003E\u003Cli\u003ETram \u003Cstrong\u003E47\u003C/strong\u003E and \u003Cstrong\u003E56A\u003C/strong\u003E does not operate between \u003Ci\u003EMóricz Zsigmond körtér M\u003C/i\u003E and \u003Ci\u003ESzent Gellért tér - Műegyetem M\u003C/i\u003E, please use replacement bus service on the affected route.\u003C/li\u003E\u003Cli\u003ETram \u003Cstrong\u003E41\u003C/strong\u003E runs on a diverted route, does not stop between \u003Ci\u003ESzent Lukács Gyógyfürdő\u003C/i\u003E and \u003Ci\u003EMóricz Zsigmond körtér M\u003C/i\u003E towards Kamaraerdei Ifj. Park.\u003C/li\u003E\u003C/ul\u003E",
+              "hu": "\u003Cul\u003E\u003Cli\u003EA \u003Cstrong\u003E19\u003C/strong\u003E-es és a \u003Cstrong\u003E49\u003C/strong\u003E-es villamos \u003Ci\u003EKelenföld vasútállomás M\u003C/i\u003E és a \u003Ci\u003ESzent Gellért tér - Műegyetem M\u003C/i\u003E között nem közlekedik, a kimaradt szakaszon pótló autóbusszal utazhatnak.\u003C/li\u003E\u003Cli\u003EA \u003Cstrong\u003E47\u003C/strong\u003E-es és az \u003Cstrong\u003E56A\u003C/strong\u003E villamos a \u003Ci\u003EMóricz Zsigmond körtér M\u003C/i\u003E és a \u003Ci\u003ESzent Gellért tér - Műegyetem M\u003C/i\u003E között nem közlekedik, a kimaradt szakaszon pótló autóbusszal utazhatnak.\u003C/li\u003E\u003Cli\u003EA \u003Cstrong\u003E41\u003C/strong\u003E-es villamos terelve közlekedik, nem érinti a \u003Ci\u003ESzent Lukács Gyógyfürdő\u003C/i\u003E és a \u003Ci\u003EMóricz Zsigmond körtér M\u003C/i\u003E közötti megállókat a Kamaraerdei Ifj. Park felé.\u003C/li\u003E\u003C/ul\u003E"
+            },
+            "someTranslation": "\u003Cul\u003E\u003Cli\u003ETram \u003Cstrong\u003E19\u003C/strong\u003E and \u003Cstrong\u003E49\u003C/strong\u003E does not operate between \u003Ci\u003EKelenföld vasútállomás M\u003C/i\u003E and \u003Ci\u003ESzent Gellért tér - Műegyetem M\u003C/i\u003E, please use replacement bus service on the affected route.\u003C/li\u003E\u003Cli\u003ETram \u003Cstrong\u003E47\u003C/strong\u003E and \u003Cstrong\u003E56A\u003C/strong\u003E does not operate between \u003Ci\u003EMóricz Zsigmond körtér M\u003C/i\u003E and \u003Ci\u003ESzent Gellért tér - Műegyetem M\u003C/i\u003E, please use replacement bus service on the affected route.\u003C/li\u003E\u003Cli\u003ETram \u003Cstrong\u003E41\u003C/strong\u003E runs on a diverted route, does not stop between \u003Ci\u003ESzent Lukács Gyógyfürdő\u003C/i\u003E and \u003Ci\u003EMóricz Zsigmond körtér M\u003C/i\u003E towards Kamaraerdei Ifj. Park.\u003C/li\u003E\u003C/ul\u003E"
+          },
+          "routes": [
+            {
+              "routeId": "BKK_3470",
+              "stopIds": [
+                "BKK_F02194",
+                "BKK_F02149",
+                "BKK_008591",
+                "BKK_008590",
+                "BKK_F02148",
+                "BKK_008593"
+              ],
+              "header": {
+                "translations": {
+                  "en": "replacement bus service between Móricz Zsigmond körtér M and Szent Gellért tér - Műegyetem M",
+                  "hu": "autóbuszos pótlás a Móricz Zsigmond körtér M és a Szent Gellért tér - Műegyetem M között"
+                },
+                "someTranslation": "replacement bus service between Móricz Zsigmond körtér M and Szent Gellért tér - Műegyetem M"
+              },
+              "effectType": "NO_SERVICE",
+              "affectedEntityDescription": {
+                "translations": {
+                  "en": "tram 47",
+                  "hu": "47-es villamos"
+                },
+                "someTranslation": "tram 47"
+              }
+            },
+            {
+              "routeId": "BKK_3561",
+              "stopIds": [
+                "BKK_F02194",
+                "BKK_F02149",
+                "BKK_008591",
+                "BKK_008590",
+                "BKK_F02148",
+                "BKK_008593"
+              ],
+              "header": {
+                "translations": {
+                  "en": "replacement bus service between Móricz Zsigmond körtér M and Szent Gellért tér - Műegyetem M",
+                  "hu": "autóbuszos pótlás a Móricz Zsigmond körtér M és a Szent Gellért tér - Műegyetem M között"
+                },
+                "someTranslation": "replacement bus service between Móricz Zsigmond körtér M and Szent Gellért tér - Műegyetem M"
+              },
+              "effectType": "NO_SERVICE",
+              "affectedEntityDescription": {
+                "translations": {
+                  "en": "tram 56A",
+                  "hu": "56A villamos"
+                },
+                "someTranslation": "tram 56A"
+              }
+            },
+            {
+              "routeId": "BKK_3410",
+              "stopIds": [
+                "BKK_F00236",
+                "BKK_069093",
+                "BKK_008750",
+                "BKK_F00051",
+                "BKK_009676",
+                "BKK_F00107",
+                "BKK_072935",
+                "BKK_008590",
+                "BKK_F02148"
+              ],
+              "header": {
+                "translations": {
+                  "en": "runs on a diverted route between Szent Lukács Gyógyfürdő and Móricz Zsigmond körtér M towards Kamaraerdei Ifjúsági Park",
+                  "hu": "terelve közlekedik a Szent Lukács Gyógyfürdő és a Móricz Zsigmond körtér M között Kamaraerdei Ifjúsági Park felé"
+                },
+                "someTranslation": "runs on a diverted route between Szent Lukács Gyógyfürdő and Móricz Zsigmond körtér M towards Kamaraerdei Ifjúsági Park"
+              },
+              "effectType": "NO_SERVICE",
+              "affectedEntityDescription": {
+                "translations": {
+                  "en": "tram 41",
+                  "hu": "41-es villamos"
+                },
+                "someTranslation": "tram 41"
+              }
+            },
+            {
+              "routeId": "BKK_3190",
+              "stopIds": [
+                "BKK_007967",
+                "BKK_F02039",
+                "BKK_F02040",
+                "BKK_F02046",
+                "BKK_F02184",
+                "BKK_F02203",
+                "BKK_F02149",
+                "BKK_008591",
+                "BKK_008590",
+                "BKK_F02148",
+                "BKK_F02202",
+                "BKK_F02181",
+                "BKK_F02047",
+                "BKK_F02042",
+                "BKK_F02038"
+              ],
+              "header": {
+                "translations": {
+                  "en": "replacement bus service between Kelenföld vasútállomás M and Szent Gellért tér - Műegyetem M",
+                  "hu": "autóbuszos pótlás Kelenföld vasútállomás M és a Szent Gellért tér - Műegyetem M között"
+                },
+                "someTranslation": "replacement bus service between Kelenföld vasútállomás M and Szent Gellért tér - Műegyetem M"
+              },
+              "effectType": "NO_SERVICE",
+              "affectedEntityDescription": {
+                "translations": {
+                  "en": "tram 19",
+                  "hu": "19-es villamos"
+                },
+                "someTranslation": "tram 19"
+              }
+            },
+            {
+              "routeId": "BKK_3490",
+              "stopIds": [
+                "BKK_007967",
+                "BKK_F02039",
+                "BKK_F02040",
+                "BKK_F02046",
+                "BKK_F02184",
+                "BKK_F02203",
+                "BKK_F02149",
+                "BKK_008591",
+                "BKK_008590",
+                "BKK_F02148",
+                "BKK_F02202",
+                "BKK_F02181",
+                "BKK_F02047",
+                "BKK_F02042",
+                "BKK_F02038"
+              ],
+              "header": {
+                "translations": {
+                  "en": "replacement bus service between Kelenföld vasútállomás M and Szent Gellért tér - Műegyetem M",
+                  "hu": "autóbuszos pótlás Kelenföld vasútállomás M és a Szent Gellért tér - Műegyetem M között"
+                },
+                "someTranslation": "replacement bus service between Kelenföld vasútállomás M and Szent Gellért tér - Műegyetem M"
+              },
+              "effectType": "NO_SERVICE",
+              "affectedEntityDescription": {
+                "translations": {
+                  "en": "tram 49",
+                  "hu": "49-es villamos"
+                },
+                "someTranslation": "tram 49"
+              }
+            }
+          ],
+          "vehicleRouteTypes": [
+            "TRAM"
+          ],
+          "priority": 0
+        }
+      }
+    },
+    "class": "entryWithReferences"
+  }
+}
