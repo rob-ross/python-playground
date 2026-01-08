@@ -15,12 +15,15 @@ def constant(c: float, range_x:int = DEFAULT_RANGE_X) -> PointList:
 
 def log_n(y_offset: float = 0, range_x:int = DEFAULT_RANGE_X) -> PointList:
     x_offset: float = 0
+    prefix: list[tuple[float, float]] = [(1,0)]
     if y_offset > 0:
         x_offset = math.log2(y_offset)
-    return [ (1, 0), ( 1 + x_offset, 0 + y_offset) ] + [(x*2 + x_offset, math.log2(x*2) + y_offset) for x in range( 2, math.ceil(range_x/2) + 2)]
+        prefix.append( ( 1 + x_offset, 0 + y_offset) )
+    prefix.extend( [(x*2 + x_offset, math.log2(x*2) + y_offset) for x in range( 2, math.ceil(range_x/2) + 2)] )
+    return prefix
 
 
-def n_log_n(range_x:int = DEFAULT_RANGE_X) -> PointList:
+def n_log_n(range_x:int) -> PointList:
     return [(x, x * math.log2(x)) for x in range(1, range_x)]
 
 def n(range_x:int = DEFAULT_RANGE_X) -> PointList:
@@ -243,6 +246,31 @@ def plot_exp_functions(file_name: str = "big_o_complexity_expon.png"):
     plt.savefig(file_name)
     print(f"Graph saved to {file_name}")
 
+def plot_linear_functions(file_name: str = "big_o_complexity_linear.png"):    
+    """Plot just the linear and log-linear Big O functions on the same graph."""
+    graph_range_x = 1000
+    graph_range_y = 10000
+    
+    show_data(graph_range_x, graph_range_y)
+    
+    plt.figure(figsize=(12, 8)) # width, height in inches
+
+    plot_smooth_curve(constant( 5 ,graph_range_x), "O(1)", graph_range_x, graph_range_y)
+    plot_smooth_curve(log_n(0, graph_range_x), "O(log n)", graph_range_x, graph_range_y)
+    plot_smooth_curve(n(graph_range_x), "O(n)", graph_range_x, graph_range_y)
+    plot_smooth_curve(n_log_n(graph_range_x), "O(n log n)", graph_range_x, graph_range_y)
+    plot_smooth_curve(n_2(graph_range_x, graph_range_y), "O(n^2)", graph_range_x, graph_range_y)
+
+    plt.title("Big O Complexity Log/Linear")
+    plt.xlabel("Elements (n)")
+    plt.ylabel("Operations")
+    plt.legend()
+    plt.grid(True)
+    plt.ylim(0, graph_range_y)  # graph viewport limits
+    plt.xlim(0, graph_range_x)
+    
+    plt.savefig(file_name)
+    print(f"Graph saved to {file_name}")    
 
 def plot_log_exp_functions(file_name: str = "big_o_complexity_log_expon.png"):
     """Plot exponential Big O functions using a logarithmic scale."""
@@ -311,10 +339,11 @@ def plot_log_exp_functions(file_name: str = "big_o_complexity_log_expon.png"):
 
 
 def main():
-    # plot_all_functions()
-    # plot_poly_functions()
-    # plot_exp_functions()
+    plot_all_functions()
+    plot_poly_functions()
+    plot_exp_functions()
     plot_log_exp_functions()
+    plot_linear_functions()
 
 if __name__ == '__main__':
     main()
