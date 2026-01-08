@@ -1,6 +1,7 @@
 import math
 import matplotlib.pyplot as plt
 import numpy as np
+from matplotlib.transforms import ScaledTranslation
 from scipy.interpolate import PchipInterpolator, make_interp_spline
 
 DEFAULT_RANGE_X = 30
@@ -219,7 +220,7 @@ def plot_poly_functions(file_name: str = "big_o_complexity_poly.png"):
 def plot_exp_functions(file_name: str = "big_o_complexity_expon.png"):
     """Plot just the exponential Big O functions on the same graph."""
     graph_range_x = 15
-    graph_range_y = 1000
+    graph_range_y = 500_000
     
     # show_data(graph_range_x, graph_range_y)
     
@@ -243,12 +244,77 @@ def plot_exp_functions(file_name: str = "big_o_complexity_expon.png"):
     print(f"Graph saved to {file_name}")
 
 
+def plot_log_exp_functions(file_name: str = "big_o_complexity_log_expon.png"):
+    """Plot exponential Big O functions using a logarithmic scale."""
+    graph_range_x = 15
+    graph_range_y = 10**15
+    
+    plt.figure(figsize=(12, 8))
+    
+    # Internal helper to interpolate in log-space.
+    # This prevents the "ripples" caused by interpolating massive values.
+    def plot_log_curve(points_list, label):
+        if not points_list:
+            return
+        x_pts = np.array([p[0] for p in points_list], dtype=float)
+        y_pts = np.array([p[1] for p in points_list], dtype=float)
+        
+        # Ensure values are at least 1 for log calculation
+        y_pts = np.where(y_pts < 1, 1, y_pts)
+        
+        # Interpolate the LOG of the values. Using log2 for consistency with other functions.
+        log_y = np.log2(y_pts)
+        x_new = np.linspace(x_pts.min(), x_pts.max(), 300)
+        spl = PchipInterpolator(x_pts, log_y)
+        y_smooth = 2**spl(x_new)
+        
+        line, = plt.plot(x_new, y_smooth, label=label)
+        
+        # Add label at the end of the visible curve
+        visible_mask = (x_new <= graph_range_x) & (y_smooth <= graph_range_y)
+        if np.any(visible_mask):
+            idx = np.where(visible_mask)[0][-1]
+            ax = plt.gca()
+            
+            # If the curve exits via the top border (y limit)
+            if y_smooth[idx] >= graph_range_y * 0.95:
+                # Use a blended transform: X is data units, Y is 0.0 to 1.0 (axes fraction)
+                # We place Y at 0.95 to be clearly inside the top border.
+                trans = ax.get_xaxis_transform()
+                plt.text(x_new[idx], 0.95, label, 
+                         color=line.get_color(), 
+                         verticalalignment='top',
+                         horizontalalignment='center',
+                         transform=trans)
+            else:
+                # Normal placement at the end of the line
+                plt.text(x_new[idx], y_smooth[idx], f"  {label}", 
+                         color=line.get_color(), 
+                         verticalalignment='bottom',
+                         horizontalalignment='left')
+
+    plot_log_curve(_2_n(graph_range_x, graph_range_y), "O(2^n)")
+    plot_log_curve(n_factorial(graph_range_x, graph_range_y), "O(n!)")
+    plot_log_curve(n_n(graph_range_x, graph_range_y), "O(n^n)")
+    plot_log_curve(_2_n_2(graph_range_x, graph_range_y), "O(2^(n^2))")
+    
+    plt.yscale('log')
+    plt.title("Big O Complexity Exponentials (Log Scale)")
+    plt.xlabel("Elements (n)")
+    plt.ylabel("Operations (Log Scale)")
+    plt.grid(True, which="both", ls="-", alpha=0.3)
+    plt.ylim(1, graph_range_y)
+    plt.xlim(0, graph_range_x)
+    
+    plt.savefig(file_name)
+    print(f"Graph saved to {file_name}")
 
 
 def main():
-    plot_all_functions()
-    plot_poly_functions()
-    plot_exp_functions()
+    # plot_all_functions()
+    # plot_poly_functions()
+    # plot_exp_functions()
+    plot_log_exp_functions()
 
 if __name__ == '__main__':
     main()
