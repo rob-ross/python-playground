@@ -45,3 +45,6 @@ print(f"True == 1.0 is {True == 1.0}")
 
 # For unrelated types, no promotion occurs and the result is False.
 print(f"'1' == 1 is {'1' == 1}")
+
+print(f"{7//2 = }")
+print(f"{-7//2 = }")

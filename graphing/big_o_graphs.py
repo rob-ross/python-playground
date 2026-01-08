@@ -1,0 +1,194 @@
+import math
+import matplotlib.pyplot as plt
+import numpy as np
+from scipy.interpolate import make_interp_spline
+
+DEFAULT_RANGE_X = 30
+PointList = list[tuple[float, float]]
+
+
+def constant(c: float, range_x:int = DEFAULT_RANGE_X) -> PointList:
+    return [(x, c) for x in range(0, range_x)]
+
+# Polynomial
+
+def log_n(y_offset: float = 0, range_x:int = DEFAULT_RANGE_X) -> PointList:
+    x_offset: float = 0
+    if y_offset > 0:
+        x_offset = math.log2(y_offset)
+    return [ (1, 0), ( 1 + x_offset, 0 + y_offset) ] + [(x*2 + x_offset, math.log2(x*2) + y_offset) for x in range( 2, math.ceil(range_x/2) + 2)]
+
+
+def n_log_n(range_x:int = DEFAULT_RANGE_X) -> PointList:
+    return [(x, x * math.log2(x)) for x in range(1, range_x)]
+
+def n(range_x:int = DEFAULT_RANGE_X) -> PointList:
+    return [(x, x) for x in range(0, range_x)]
+
+def n_2(range_x:int = DEFAULT_RANGE_X) -> PointList:
+    return [(x, x**2) for x in range(0, range_x)]
+
+def n_3(range_x:int = DEFAULT_RANGE_X) -> PointList:
+    return [(x, x**3) for x in range(0, range_x)]
+
+# Exponential
+
+def _2_n(range_x:int = DEFAULT_RANGE_X) -> PointList:
+    return [(x, 2**x) for x in range(0, range_x)]
+
+# (Factorial) 
+def n_factorial(range_x:int = DEFAULT_RANGE_X) -> PointList:
+    return [(x, math.factorial(x)) for x in range(0, range_x)]
+
+# Super Exponential
+def n_n(range_x:int = DEFAULT_RANGE_X) -> PointList:
+    return [(x, x**x) for x in range(0, range_x)]
+
+# Double-exponential 2^(N^k)
+def _2_n_2(range_x:int = DEFAULT_RANGE_X) -> PointList:
+    return [(x, 2**(x**2)) for x in range(0, range_x)]
+
+# Tetration / up-arrow N↑↑N
+
+def plot_smooth_curve(points: PointList, label: str, range_x:int, range_y:int):
+    if not points:
+        return
+    
+    x_val = [p[0] for p in points]
+    y_val = [p[1] for p in points]
+
+    # Convert to numpy arrays
+    x_np = np.array(x_val)
+    y_np = np.array(y_val)
+
+    # Create smooth curve using spline interpolation
+    # We need enough points for interpolation
+    if len(points) > 3:
+        # x_new = np.linspace(x_np.min(), x_np.max(), 300)
+        x_new = np.linspace(x_np.min(), range_x, 300)
+    
+        spl = make_interp_spline(x_np, y_np, k=3)  # B-spline with degree 3
+        y_smooth = spl(x_new)
+        line, = plt.plot(x_new, y_smooth, label=label)
+        
+        # Add label at the end of the curve or where it exits the graph
+        y_limit = range_y
+        label_y_target = range_y - 50
+        visible_x_limit = range_x
+        
+        if np.max(y_smooth) > y_limit:
+            # If curve goes out of bounds, label it below the top edge
+            idx = (np.abs(y_smooth - label_y_target)).argmin()
+            # print(f"Curve {label} exceeds y limit, labeling at y={label_y_target}")
+            ha = 'right'
+            adjusted_y = range_y - 10
+            if label == "O(2^n)":
+                # UGLY TEMP HACK to adjust position of label for this graph.
+                adjusted_y = 500
+                ha = "left"
+            
+            plt.text(x_new[idx], adjusted_y, f"  {label}",
+                     color=line.get_color(),
+                     verticalalignment='top',
+                     horizontalalignment=ha)
+        else:
+            # Otherwise label it at the end or visible limit            
+            idx = (np.abs(x_new - visible_x_limit)).argmin()
+            ha = 'right'
+        
+            plt.text(x_new[idx], y_smooth[idx], f"  {label}", 
+                     color=line.get_color(), 
+                     verticalalignment='bottom',
+                     horizontalalignment=ha)
+            
+
+    else:
+        # not enough points, fall back to a linear plot
+        line, = plt.plot(x_np, y_np, label=label)
+        plt.text(x_np[-1], y_np[-1], f"  {label}", 
+                 color=line.get_color(), 
+                 verticalalignment='bottom',
+                 horizontalalignment='right')
+
+def show_data(range_x: int = DEFAULT_RANGE_X) :
+    # Helper to format points to 2 decimal places
+    def fmt(points):
+        return [(round(x, 2), round(y, 2)) for x, y in points]
+    print(f"{range_x=}")
+    # print(f"{constant(range_y * .05)=}")
+    # print(f"{fmt(log_n(range_y * .1))=}")
+    # print(f"{fmt(n_log_n())=}")
+    # print(f"{n()=}")
+    # print(f"{n_2()=}")
+    # print(f"{n_3()=}")
+    print(f"{_2_n(range_x)=}")
+    print(f"{n_factorial(range_x)=}")
+    # print(f"{n_n()=}")
+    # print(f"{_2_n_2()=}")    
+
+def plot_all_functions(file_name: str = "big_o_complexity_all.png"):
+    """Plot all the standard Big O functions on the same graph."""
+    graph_range_x = 30
+    graph_range_y = 600
+    plt.figure(figsize=(12, 8)) # width, height in inches
+    
+    plot_smooth_curve(constant( 5 ,graph_range_x), "O(1)", graph_range_x, graph_range_y)
+    plot_smooth_curve(log_n(graph_range_y * .1, graph_range_x), "O(log n)", graph_range_x, graph_range_y)
+    plot_smooth_curve(n(graph_range_x), "O(n)", graph_range_x, graph_range_y)
+    plot_smooth_curve(n_log_n(graph_range_x), "O(n log n)", graph_range_x, graph_range_y)
+    plot_smooth_curve(n_2(graph_range_x), "O(n^2)", graph_range_x, graph_range_y)
+    plot_smooth_curve(n_3(11), "O(n^3)", graph_range_x, graph_range_y)
+    plot_smooth_curve(_2_n(8), "O(2^n)", graph_range_x, graph_range_y)
+    plot_smooth_curve(n_factorial(6), "O(n!)", graph_range_x, graph_range_y)
+    
+    plot_smooth_curve(n_n(5), "O(n^n)", graph_range_x, graph_range_y) # Grows too fast to visualize well with others
+    # plot_smooth_curve(_2_n_2(4), "O(2^(n^2))", graph_range_x, graph_range_y) # Grows too fast
+    
+    plt.title("Big O Notation Complexity")
+    plt.xlabel("Elements (n)")
+    plt.ylabel("Operations")
+    # plt.legend() # Removed legend since we have labels on curves
+    plt.grid(True)
+    plt.ylim(0, graph_range_y)  # graph viewport limits
+    plt.xlim(0, graph_range_x)
+    
+    plt.savefig(file_name)
+    print(f"Graph saved to {file_name}")    
+
+def plot_poly_functions(file_name: str = "big_o_complexity_poly.png"):
+    """Plot just the polynomial Big O functions on the same graph."""
+    graph_range_x = 15
+    graph_range_y = 3000
+    
+    show_data(graph_range_x)
+    
+    plt.figure(figsize=(12, 8)) # width, height in inches
+
+    plot_smooth_curve(n_2(graph_range_x), "O(n^2)", graph_range_x, graph_range_y)
+    plot_smooth_curve(n_3(graph_range_x), "O(n^3)", graph_range_x, graph_range_y)
+    plot_smooth_curve(_2_n(graph_range_x), "O(2^n)", graph_range_x, graph_range_y)
+    plot_smooth_curve(n_factorial(graph_range_x), "O(n!)", graph_range_x, graph_range_y)
+    
+    #plot_smooth_curve(n_n(graph_range_x), "O(n^n)", graph_range_x, graph_range_y) # Grows too fast to visualize well with others
+    # plot_smooth_curve(_2_n_2(graph_range_x), "O(2^(n^2))", graph_range_x, graph_range_y) # Grows too fast
+    
+    plt.title("Big O Complexity Polynomials")
+    plt.xlabel("Elements (n)")
+    plt.ylabel("Operations")
+    plt.legend()
+    plt.grid(True)
+    plt.ylim(0, graph_range_y)  # graph viewport limits
+    plt.xlim(0, graph_range_x)
+    
+    plt.savefig(file_name)
+    print(f"Graph saved to {file_name}")
+
+
+
+
+def main():
+    plot_all_functions()
+    plot_poly_functions()
+
+if __name__ == '__main__':
+    main()

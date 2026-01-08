@@ -1,0 +1,6 @@
+aoc-lube
+networkx
+numpy
+batgrl
+matplotlib
+scipy

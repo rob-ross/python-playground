@@ -1,0 +1,3 @@
+aoc-lube
+networkx
+numpy

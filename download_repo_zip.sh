@@ -3,6 +3,8 @@
 # run this in the folder where you want the zip downloaded into
 curl -L -o repo.zip "https://api.github.com/repos/salt-die/Advent-of-Code/zipball/4d24c327b68cf523c18db360bb8792cafbcddcc8"
 
+# this should work as well to get main branch: curl -L -o repo.zip "https://api.github.com/repos/salt-die/Advent-of-Code/zipball/main"
+
 # extract into a temporary directory
 mkdir tmp-unzip
 unzip -q repo.zip -d tmp-unzip

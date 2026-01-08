@@ -63,3 +63,5 @@ secrets.*
 # Log files
 *.log
 logs/
+
+/adventOfCode/settings.txt
