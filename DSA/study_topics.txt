@@ -1,0 +1,9 @@
+
+
+Reservoir sampling (k = 1)
+
+The rule (restated precisely)
+When visiting the i-th node:
+Replace the current choice with probability 1 / i.
+This rule is not derived from knowing whether more nodes exist. It is chosen so that probabilities remain balanced after future steps.
+Keep old choice with probability ( i - 1 ) / i
