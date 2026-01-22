@@ -60,6 +60,17 @@ class MyCalendar:
             return False
             
         self.schedule.insert(index, (start_time, end_time))
+        
+        # Merge with next if abutting
+        if index + 1 < len(self.schedule) and self.schedule[index][END] == self.schedule[index + 1][START]:
+            self.schedule[index] = (self.schedule[index][START], self.schedule[index + 1][END])
+            self.schedule.pop(index + 1)
+        
+        # Merge with prev if abutting
+        if index > 0 and self.schedule[index - 1][END] == self.schedule[index][START]:
+            self.schedule[index - 1] = (self.schedule[index - 1][START], self.schedule[index][END])
+            self.schedule.pop(index)
+            
         return True
 
     def display_schedule_block(self) -> None:
