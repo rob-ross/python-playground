@@ -1,32 +1,36 @@
 from DSA.sorting.shuffle import fisher_yates_shuffle, verify_is_sorted
 
 
-def merge_by_indices(nums: list[int], left_start: int, left_end: int, right_start:int, right_end: int) -> list[int]:
-    """ Merge the sublists bounded by the argument indices. Merges in-place."""
-    
+def _merge_by_indices(nums: list[int], buffer: list[int], left_start: int, left_end: int, right_start:int, right_end: int) -> list[int]:
+    """ Merge the sublists bounded by the argument indices. Merges to buffer."""
     left_index = left_start
     right_index = right_start
-    merged = []
+    k = 0
         
     while left_index <= left_end and right_index <= right_end:
         if nums[left_index] <= nums[right_index]:
-            # we fill the sublist to the left, so this is already in the correct position
-            merged.append(nums[left_index])
+            buffer[k] = nums[left_index]
             left_index += 1
         else:
-            merged.append(nums[right_index])
-            right_index += 1                
+            buffer[k] = nums[right_index]
+            right_index += 1
+        k += 1
     
     if left_index <= left_end:
-        merged.extend(nums[left_index:left_end + 1])
-    if right_index <= right_end:
-        merged.extend(nums[right_index: right_end + 1])
+        remaining = left_end - left_index + 1
+        buffer[k : k + remaining] = nums[left_index : left_end + 1]
+        k += remaining
         
-    nums[left_start : right_end + 1] = merged
+    if right_index <= right_end:
+        remaining = right_end - right_index + 1
+        buffer[k : k + remaining] = nums[right_index : right_end + 1]
+        k += remaining
+        
+    nums[left_start : right_end + 1] = buffer[:k]
         
     return nums
 
-def insertion_sort_range(nums: list[int], start: int, end: int) -> None:
+def _insertion_sort_range(nums: list[int], start: int, end: int) -> None:
     """Sorts the sublist defined by start and end (inclusive) using Insertion Sort."""
     for i in range(start + 1, end + 1):
         key = nums[i]
@@ -36,24 +40,29 @@ def insertion_sort_range(nums: list[int], start: int, end: int) -> None:
             j -= 1
         nums[j + 1] = key
 
-def merge_sort_by_indices(nums: list[int], start_index: int, end_index: int) -> list[int]:
+def _merge_sort_by_indices(nums: list[int], buffer: list[int], start_index: int, end_index: int) -> list[int]:
     length = end_index - start_index + 1
     # Optimization: Use Insertion Sort for small subarrays to avoid recursion overhead
     if length <= 10:
-        insertion_sort_range(nums, start_index, end_index)
+        _insertion_sort_range(nums, start_index, end_index)
         return nums
     
     midpoint = (start_index + end_index) // 2
     
-    left_sorted = merge_sort_by_indices(nums, start_index, midpoint)
+    left_sorted = _merge_sort_by_indices(nums, buffer, start_index, midpoint)
     
-    right_sorted = merge_sort_by_indices(nums, midpoint + 1, end_index)
+    right_sorted = _merge_sort_by_indices(nums, buffer, midpoint + 1, end_index)
     
-    return merge_by_indices(nums, start_index, midpoint, midpoint + 1, end_index)
-    
+    return _merge_by_indices(nums, buffer, start_index, midpoint, midpoint + 1, end_index)
+
+def merge_sort(nums: list[int]) -> list[int]:
+    """worst/average/best: Theta(n log n) time, Theta(n) space """
+    length = len(nums)
+    buffer: list[int] = [0] * length
+    return _merge_sort_by_indices(nums, buffer,0, length - 1)
 
 
-def merge(first:list[int], second:list[int]) -> list[int]:
+def merge_slices(first:list[int], second:list[int]) -> list[int]:
     len1 = len(first)
     len2 = len(second)
     left_index = 0
@@ -74,17 +83,17 @@ def merge(first:list[int], second:list[int]) -> list[int]:
  
     return merged
 
-def merge_sort(nums: list[int]) -> list[int]:
+def merge_sort_slices(nums: list[int]) -> list[int]:
     
     if len(nums) <= 1:
         return nums
     
     midpoint = len(nums) // 2
     
-    left_sorted = merge_sort(nums[:midpoint])
-    right_sorted = merge_sort(nums[midpoint:])
+    left_sorted = merge_sort_slices(nums[:midpoint])
+    right_sorted = merge_sort_slices(nums[midpoint:])
     
-    return merge(left_sorted, right_sorted)
+    return merge_slices(left_sorted, right_sorted)
 
 
 def t1():
@@ -93,7 +102,7 @@ def t1():
     
     shuffled_nums = fisher_yates_shuffle(nums)
     print(f"shuffled: {shuffled_nums}")
-    sorted_nums = merge_sort(shuffled_nums)
+    sorted_nums = merge_sort_slices(shuffled_nums)
     print(f"  sorted: {sorted_nums}")
     print(f"  is sorted: {verify_is_sorted(sorted_nums)}")
     
@@ -104,7 +113,7 @@ def t1():
     
     
     print(f"    {shuffled_nums2=}")
-    sorted_nums2 = merge_sort_by_indices(shuffled_nums2,0, len(shuffled_nums2) - 1)
+    sorted_nums2 = merge_sort(shuffled_nums2)
     print(f"sorted by indices: {sorted_nums2}")
     print(f"  is sorted: {verify_is_sorted(sorted_nums2)}")
 
