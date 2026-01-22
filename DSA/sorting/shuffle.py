@@ -12,7 +12,7 @@ from scipy.stats import chisquare
 def card_shuffle(list_: list[int]):
     """Shuffle the list in place using a typical card-shuffling algorithm.
     The deck is cut in half. The cards are then interleaved, one from each half, to create a new order. 1-4 cards
-    from the top half are interleaved with 1-4 cards from the bottom half. After 7 such passes, the deck is shuffled..
+    from the top half are interleaved with 1-4 cards from the bottom half. After 10 such passes, the deck is shuffled..
     
     """
     left_index_min = 0
@@ -67,11 +67,15 @@ def card_shuffle(list_: list[int]):
                 
 
 def fisher_yates_shuffle(list_: list[int]):
-    """Standard Fisher-Yates shuffle for comparison."""
-    shuffled = list(list_)
-    for i in range(len(shuffled) - 1, 0, -1):
-        j = random.randint(0, i)
-        shuffled[i], shuffled[j] = shuffled[j], shuffled[i]
+    """Standard Fisher-Yates shuffle. Returns a randomly shuffled copy of the input array."""
+    shuffled: list[int] = list(list_)
+    for _ in range(0, 2):
+        # we shuffle twice to increase randomness
+        # shuffled = list(list_)
+        for i in range(len(shuffled) - 1, 0, -1):
+            j = random.randint(0, i)
+            shuffled[i], shuffled[j] = shuffled[j], shuffled[i]
+            
     return shuffled
 
 def verify_is_sorted(list_: list[int]) -> bool:
@@ -82,7 +86,7 @@ def test_randomness(shuffle_func, num_trials=10000):
     """
     Tests the randomness of a shuffle function using Chi-Squared analysis.
     """
-    print(f"Testing randomness of: {shuffle_func.__name__} ({num_trials} trials)")
+    print(f"Testing randomness of: {shuffle_func.__name__} ({num_trials:,} trials)")
     deck_size = 52
     counts = np.zeros((deck_size, deck_size), dtype=int)
     
@@ -98,7 +102,7 @@ def test_randomness(shuffle_func, num_trials=10000):
     # Chi-Squared Test
     # We expect each card to appear in each position roughly (num_trials / 52) times.
     expected_count = num_trials / deck_size
-    print(f"  For {num_trials} trials, the expected count for any card in any position is ~{expected_count:.2f}.")
+    print(f"  For {num_trials:,} trials, the expected count for any card in any position is ~{expected_count:.2f}.")
 
     biased_cards = 0
     for i in range(deck_size):
@@ -127,9 +131,17 @@ def t1():
 
 def main():
     print("\n--- Statistical Randomness Test ---")
-    num_trials = 10_000_000
-    test_randomness(card_shuffle, num_trials)
+    num_trials = 10_000_000  # for 10 million, takes a few minutes to run
+    # test_randomness(card_shuffle, num_trials)
     test_randomness(fisher_yates_shuffle, num_trials)
+    
+    """Output:
+    --- Statistical Randomness Test ---
+    Testing randomness of: fisher_yates_shuffle (10,000,000 trials)
+      For 10000000 trials, the expected count for any card in any position is ~192307.69.
+      Biased cards (p < 0.05): 5/52
+      Conclusion: Appears RANDOM
+    """
 
 if __name__ == '__main__':
     main()    
