@@ -112,9 +112,11 @@ def test_randomness(shuffle_func, num_trials=10000):
             biased_cards += 1
             
     print(f"  Biased cards (p < 0.05): {biased_cards}/{deck_size}")
-    # The p-value of 0.05 means we expect to see a "biased" result due to random chance
-    # in about 5% of cases. For 52 cards, that's about 2.6 false positives (52 * 0.05).
-    # A threshold of 5 provides a safe margin above this expected statistical noise.
+    """    
+    The p-value of 0.05 means we expect to see a "biased" result due to random chance
+    in about 5% of cases. For 52 cards, that's about 2.6 false positives (52 * 0.05).
+    A threshold of 5 provides a safe margin above this expected statistical noise.
+    """
     if biased_cards > 5:
         print("  Conclusion: Likely BIASED")
     else:

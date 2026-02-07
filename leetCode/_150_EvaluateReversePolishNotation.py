@@ -41,17 +41,47 @@ Explanation: ((10 * (6 / ((9 + 3) * -11))) + 17) + 5
 
 Constraints:
 
-1 <= tokens.length <= 104
+1 <= tokens.length <= 10**4
 tokens[i] is either an operator: "+", "-", "*", or "/", or an integer in the range [-200, 200]
 """
 
 class Solution:
+    
     def evalRPN(self, tokens: list[str]) -> int:
+        stack = []
+        for t in tokens:
+            # We check for operators first. 
+            # In a typical RPN expression, operators are fewer than numbers,
+            # but checking them is just a pointer comparison (very fast).
+            match t:
+                case '+':
+                    stack.append(stack.pop() + stack.pop())
+                case '-':
+                    rhs = stack.pop()
+                    lhs = stack.pop()
+                    stack.append(lhs - rhs)
+                case '*':
+                    stack.append(stack.pop() * stack.pop())
+                case '/':
+                    rhs = stack.pop()
+                    lhs = stack.pop()
+                    stack.append(int(lhs / rhs))
+                case _:
+                    # If it's not an operator, it's a number.
+                    stack.append(int(t))
+        return stack[0]
+
+
+
+
+
+
+    def evalRPN_Recursive(self, tokens: list[str]) -> int:
         # tokens can already be treated like a stack
         token = tokens.pop()
         if token in [ '+', '-', '*', '/']:
-            rhs = self.evalRPN(tokens)
-            lhs = self.evalRPN(tokens)
+            rhs = self.evalRPN_Recursive(tokens)
+            lhs = self.evalRPN_Recursive(tokens)
             if token == '+':
                 return lhs + rhs
             if token == '-':
@@ -67,13 +97,13 @@ class Solution:
     
 
 def t1() -> None:
-    result = Solution().evalRPN(["2","1","+","3","*"])
+    result = Solution().evalRPN_Recursive(["2", "1", "+", "3", "*"])
     assert result == 9
     
-    result = Solution().evalRPN(["4","13","5","/","+"])
+    result = Solution().evalRPN_Recursive(["4", "13", "5", "/", "+"])
     assert result == 6
     
-    result = Solution().evalRPN(["10","6","9","3","+","-11","*","/","*","17","+","5","+"])
+    result = Solution().evalRPN_Recursive(["10", "6", "9", "3", "+", "-11", "*", "/", "*", "17", "+", "5", "+"])
     assert result == 22
 
 

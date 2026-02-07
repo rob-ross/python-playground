@@ -217,6 +217,11 @@ def find_optimal_len_for_bin_search():
     random   : avg:  22 [1, 6, 10, 14, 17, 20, 25, 27, 31, 37, 41, 46]
     weighted_score=9.45
     """
+    
+    # average  : avg:   7 [2, 4, 11, 13]
+    # worst    : avg:   2 [1, 4]
+    # random   : avg:  22 [1, 6, 10, 14, 17, 20, 25, 27, 31, 37, 41, 46]
+    # weighted_score=9.45
 
 def t_linear_search():
     N: int = 20

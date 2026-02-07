@@ -1,0 +1,2 @@
+groovy script to parse multiple space delimited items on a line:
+groovyScript("def s=_1 ?: \"\";\n def parts=s.trim().split(/\\s+/).findAll{it};\n return parts.collect{ \"{\"+it+\"=}\" }.join(\", \")", SELECTION)

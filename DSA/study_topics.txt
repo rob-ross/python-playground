@@ -6,4 +6,9 @@ The rule (restated precisely)
 When visiting the i-th node:
 Replace the current choice with probability 1 / i.
 This rule is not derived from knowing whether more nodes exist. It is chosen so that probabilities remain balanced after future steps.
-Keep old choice with probability ( i - 1 ) / i
+Keep old choice with probability ( i - 1 ) / i ; multiply by probability of old choice to calculate new probability after visiting new node:
+Example: we have visited 3 nodes. We visit the 4th node. The probability of choosing it is 1/4. The probability of having chosen a value
+from all the previous nodes is therefore 3/4. There were 3 possible choices before the 4th node. Each choice is now
+ (3/4) * ( 1/3) = 3/12 = 1/4. 
+ 
+  

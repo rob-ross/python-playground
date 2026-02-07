@@ -16,9 +16,9 @@ def typeConversion() -> None:
 def arrayRepitition() -> None:
     list1 = [ [1] * 3]
     list2 = list1 * 3
-    print(list1, list2)
+    print(f"{list1=}, {list2=}")
     list1[0][0] = 99
-    print(list2)
+    print(f"{list2=}")
     
     list5 = [[1]] * 3
     print("List5:", list5)

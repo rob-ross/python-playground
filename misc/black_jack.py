@@ -1,272 +1,246 @@
-from typing import Any
 
 import random
 import os
 import time
 
+SUITS = ["♣", "♦", "♥", "♠"]
+RANKS = ["A", "2", "3", "4", "5", "6", "7", "8", "9", "10", "J", "Q", "K"]
+DEALER_CARDS = []
+PLAYER_CARDS = []
+DECK = []
 
-deck: list[dict[str | Any, str | Any]]=\
-    [{'A':'+---+\n|♥  |\n| A |\n|  ♥|\n+---+'
-          ,'2':'+---+\n|♥  |\n| 2 |\n|  ♥|\n+---+'
-          ,'3':'+---+\n|♥  |\n| 3 |\n|  ♥|\n+---+'
-          ,'4':'+---+\n|♥  |\n| 4 |\n|  ♥|\n+---+'
-          ,'5':'+---+\n|♥  |\n| 5 |\n|  ♥|\n+---+'
-          ,'6':'+---+\n|♥  |\n| 6 |\n|  ♥|\n+---+'
-          ,'7':'+---+\n|♥  |\n| 7 |\n|  ♥|\n+---+'
-          ,'8':'+---+\n|♥  |\n| 8 |\n|  ♥|\n+---+'
-          ,'9':'+---+\n|♥  |\n| 9 |\n|  ♥|\n+---+'
-          ,'10':'+----+\n|♥  |\n| 10 |\n|  ♥|\n+----+'
-          ,'10':'+---+\n|♥  |\n| J |\n|  ♥|\n+---+'
-          ,'10':'+---+\n|♥  |\n| Q |\n|  ♥|\n+---+'
-          ,'10':'+---+\n|♥  |\n| K |\n|  ♥|\n+---+'}
-    ,{'A':'+---+\n|♦  |\n| A |\n|  ♦|\n+---+'
-          ,'2':'+---+\n|♦  |\n| 2 |\n|  ♦|\n+---+'
-          ,'3':'+---+\n|♦  |\n| 3 |\n|  ♦|\n+---+'
-          ,'4':'+---+\n|♦  |\n| 4 |\n|  ♦|\n+---+'
-          ,'5':'+---+\n|♦  |\n| 5 |\n|  ♦|\n+---+'
-          ,'6':'+---+\n|♦  |\n| 6 |\n|  ♦|\n+---+'
-          ,'7':'+---+\n|♦  |\n| 7 |\n|  ♦|\n+---+'
-          ,'8':'+---+\n|♦  |\n| 8 |\n|  ♦|\n+---+'
-          ,'9':'+---+\n|♦  |\n| 9 |\n|  ♦|\n+---+'
-          ,'10':'+----+\n|♦  |\n| 10 |\n|  ♦|\n+----+'
-          ,'10':'+---+\n|♦  |\n| J |\n|  ♦|\n+---+'
-          ,'10':'+---+\n|♦  |\n| Q |\n|  ♦|\n+---+'
-          ,'10':'+---+\n|♦  |\n| K |\n|  ♦|\n+---+'}
-    ,{'A':'+---+\n|♠  |\n| A |\n|  ♠|\n+---+'
-          ,'2':'+---+\n|♠  |\n| 2 |\n|  ♠|\n+---+'
-          ,'3':'+---+\n|♠  |\n| 3 |\n|  ♠|\n+---+'
-          ,'4':'+---+\n|♠  |\n| 4 |\n|  ♠|\n+---+'
-          ,'5':'+---+\n|♠  |\n| 5 |\n|  ♠|\n+---+'
-          ,'6':'+---+\n|♠  |\n| 6 |\n|  ♠|\n+---+'
-          ,'7':'+---+\n|♠  |\n| 7 |\n|  ♠|\n+---+'
-          ,'8':'+---+\n|♠  |\n| 8 |\n|  ♠|\n+---+'
-          ,'9':'+---+\n|♠  |\n| 9 |\n|  ♠|\n+---+'
-          ,'10':'+----+\n|♠  |\n| 10 |\n|  ♠|\n+----+'
-          ,'10':'+---+\n|♠  |\n| J |\n|  ♠|\n+---+'
-          ,'10':'+---+\n|♠  |\n| Q |\n|  ♠|\n+---+'
-          ,'10':'+---+\n|♠  |\n| K |\n|  ♠|\n+---+'}
-    ,{'A':'+---+\n|♣  |\n| A |\n|  ♣|\n+---+'
-          ,'2':'+---+\n|♣  |\n| 2 |\n|  ♣|\n+---+'
-          ,'3':'+---+\n|♣  |\n| 3 |\n|  ♣|\n+---+'
-          ,'4':'+---+\n|♣  |\n| 4 |\n|  ♣|\n+---+'
-          ,'5':'+---+\n|♣  |\n| 5 |\n|  ♣|\n+---+'
-          ,'6':'+---+\n|♣  |\n| 6 |\n|  ♣|\n+---+'
-          ,'7':'+---+\n|♣  |\n| 7 |\n|  ♣|\n+---+'
-          ,'8':'+---+\n|♣  |\n| 8 |\n|  ♣|\n+---+'
-          ,'9':'+---+\n|♣  |\n| 9 |\n|  ♣|\n+---+'
-          ,'10':'+----+\n|♣  |\n| 10 |\n|  ♣|\n+----+'
-          ,'10':'+---+\n|♣  |\n| J |\n|  ♣|\n+---+'
-          ,'10':'+---+\n|♣  |\n| Q |\n|  ♣|\n+---+'
-          ,'10':'+---+\n|♣  |\n| K |\n|  ♣|\n+---+'}]
+for suit in SUITS:
+    for rank in RANKS:
+        card = (suit, rank)
+        DECK.append(card)
+DECK_COPY = DECK.copy()
 
-dealer_cards=['+---+\n|░░░|\n|░░░|\n|░░░|\n+---+']
-player_cards=[]
-dealer_numbers=[]
-player_numbers=[]
-deck_copy = deck.copy()
+def draw() -> tuple:
+    """DRAWS A CARD"""
+    card = random.choice(DECK_COPY)
+    DECK_COPY.remove(card)
+    return card
 
-def make_deck() -> list[ dict[str | Any, str | Any] ]:
-    deck = []
-    prefix = '+---+\n|'
-    infix = '{suit}  |\n| {rank} |\n|  {suit}'
-    suffix = '|\n+---+'
-    for suit in ['♥', '♦', '♠', '♣']:
-        suit_dict = {}
-        for rank in [ 'A'] + [ str(i) for i in range(2,11) ]:
-            suit_dict[rank] = f"{prefix}{infix.format(suit=suit, rank=rank.ljust(1))}{suffix}"    
-        deck.append(suit_dict)
-            
-    
-    return deck
-            
-
-def clear_screen()->None:
+def clear_screen() -> None:
     """Clear terminal by calling this function"""
     os.system("cls" if os.name == "nt" else "clear")
-def first_deal()->None:
-    """deals the first hand"""
-    #dealer logic
-    drawn=draw()
-    dealer_card_number=drawn[0]
-    dealer_card=drawn[1]
-    dealer_numbers.append(dealer_card_number)
-    dealer_cards.append(dealer_card)
-    #player logic
-    for i in range(0,2):
-        drawn=draw()
-        player_card_number=drawn[0]
-        player_card=drawn[1]
-        player_numbers.append(player_card_number)
-        player_cards.append(player_card)
-def draw():
-    """it draws a random card"""
+
+def first_deal() -> None:
+    """First deal logic"""
+    DEALER_CARDS.append(("?","?"))
+    DEALER_CARDS.append(draw())
+    PLAYER_CARDS.append(draw())
+    PLAYER_CARDS.append(draw())
+
+def cards_print(list) -> None:
+    """Cards print logic"""
+    SUIT_LIST1 = []
+    SUIT_LIST2 = []
+    RANK_LIST = []
+    LENGTH = len(list)
     
-    random_type = random.choice(deck_copy)
-    random_key = random.choice(list(random_type))
-    random_card = random_type[random_key]
-    for ind,element in enumerate(deck_copy):
-        if element == random_type:
-            ff=ind
-            break
+    print("🧙‍♂ Dealer cards")
+    for i in list:
+        suit = i[0]
+        rank = i[1]
+        SUIT_LIST1.append(f"|{suit}  |")
+        SUIT_LIST2.append(f"|  {suit}|")
+        RANK_LIST.append(f"| {rank} |")
+    print("+---+"*LENGTH)
+    print("".join(SUIT_LIST1))
+    print("".join(RANK_LIST))
+    print("".join(SUIT_LIST2))
+    print("+---+"*LENGTH)
+
+def player_sum() -> int:
+    """Player sum logic"""
+    PLAYER_SUM_LIST = []
+    PS = 0
     
-    del deck_copy[ff][random_key]
-    return random_key,random_card
-def dealer_hit()->None:
-    dealer_sum=0
-    drawn=draw()
-    dealer_card_number=drawn[0]
-    dealer_card=drawn[1]
-    dealer_numbers.append(dealer_card_number)
-    dealer_cards.append(dealer_card)
-    for i in dealer_numbers:
-        if i =='A':
-            i = 11
-            dealer_sum=dealer_sum+i
+    for i in PLAYER_CARDS:
+        rank = i[1]
+        PLAYER_SUM_LIST.append(rank)
+    for i in PLAYER_SUM_LIST:
+        if i == "A":
+            PS = PS + 11
+        elif i == "J" or i == "Q" or i == "K":
+            PS = PS + 10
         else:
-            dealer_sum=dealer_sum+int(i)
-    if dealer_sum != 21:
-        if dealer_sum > 21:
-            print("you win")
-            playagain()
-    elif dealer_sum == 21:
-        print("dealer wins")
-        playagain()
-    dealer_hit()
-def dealer_stand()->None:
-    dealer_sum=0
-    player_sum=0
-    for i in player_numbers:
-        if i =='A':
-            i = 11
-            player_sum = player_sum + i
-        else:
-            player_sum = player_sum + int(i)
-    for i in dealer_numbers:
-        if i =='A':
-            i = 11
-            dealer_sum = dealer_sum + i
-        else:
-            dealer_sum = dealer_sum + int(i)
-    if player_sum>dealer_sum:
-        print("you win")
-        playagain()
-    else:
-        print("dealer wins")
-        playagain()
-        
-        
-def display_cards(cards:list[str])->None:
-    for c in cards:
-        print(f"{c}")
-        
+            PS = PS + int(i)
     
-        
-def hit()->None:
-    """hit logic"""
-    player_sum=0
-    drawn = draw()
-    player_card_number=drawn[0]
-    player_card=drawn[1]
-    player_numbers.append(player_card_number)
-    player_cards.append(player_card)
+    SUM=ace(PLAYER_SUM_LIST)
+    if SUM != 0:
+        if PS > 21:
+            PS = PS - (10*SUM)
+    return PS
+
+def dealer_sum() -> int:
+    """Dealer sum logic"""
+    DEALER_SUM_LIST = []
+    DS = 0
+    
+    for i in DEALER_CARDS:
+        rank = i[1]
+        DEALER_SUM_LIST.append(rank)
+    for i in DEALER_SUM_LIST:
+        if i == "A":
+            DS = DS + 11
+        elif i == "J" or i == "Q" or i == "K":
+            DS = DS + 10
+        else:
+            DS = DS + int(i)
+    
+    SUM=ace(DEALER_SUM_LIST)
+    if SUM != 0:
+        if DS > 21:
+            DS = DS - (10*SUM)
+    return DS
+
+def hit() -> None:
+    """Hit logic"""
+    PLAYER_CARDS.append(draw())
     clear_screen()
-    display_cards(dealer_cards)
-    display_cards(player_cards)
-    for i in player_numbers:
-        if i =='A':
-            i = 11
-            player_sum = player_sum + i
-        else:
-            player_sum = player_sum + int(i)
-    if not player_sum == 21:
-        if player_sum > 21:
-            print("you bust")
+    cards_print(DEALER_CARDS)
+    cards_print(PLAYER_CARDS)
+    
+    PS = player_sum()
+    if not PS == 21:
+        if PS > 21:
+            gameover()
             playagain()
-    elif player_sum == 21:
-        print("you win")
+    elif PS == 21:
+        win()
         playagain()
+    
     decision()
-def stand()->None:
-    """stand logic"""
-    dealer_sum=0
-    drawn=draw()
-    player_card_number=drawn[0]
-    player_card=drawn[1]
-    dealer_cards.pop(0)
-    dealer_cards.append(player_card)
-    dealer_numbers.append(player_card_number)
+
+def stand() -> None:
+    """Stand logic"""
+    DEALER_CARDS.pop(0)
+    DEALER_CARDS.append(draw())
     clear_screen()
-    display_cards(dealer_cards)
-    display_cards(player_cards)
-    for i in dealer_numbers:
-        if i =='A':
-            i = 11
-            dealer_sum=dealer_sum+i
-        else:
-            dealer_sum=dealer_sum+int(i)
-    if not dealer_sum == 21:
-        if dealer_sum > 21:
-            print("you win")
+    cards_print(DEALER_CARDS)
+    cards_print(PLAYER_CARDS)
+    
+    DS = dealer_sum()
+    if not DS == 21:
+        if DS > 21:
+            win()
             playagain()
-    elif dealer_sum == 21:
-        print("dealer wins")
+    elif DS == 21:
+        gameover()
         playagain()
-    if dealer_sum>=16:
+    
+    if DS >= 16:
         dealer_hit()
     else:
         dealer_stand()
-def decision()->None:#checked
+
+def dealer_hit() -> None:
+    """Dealer hit logic"""
+    DEALER_CARDS.append(draw())
+    clear_screen()
+    cards_print(DEALER_CARDS)
+    cards_print(PLAYER_CARDS)
+    
+    DS = dealer_sum()
+    if DS != 21:
+        if DS > 21:
+            win()
+            playagain()
+    elif DS == 21:
+        gameover()
+        playagain()
+    
+    dealer_hit()
+
+def dealer_stand() -> None:
+    """Dealer stand logic"""
+    DS = dealer_sum()
+    PS = player_sum()
+    clear_screen()
+    cards_print(DEALER_CARDS)
+    cards_print(PLAYER_CARDS)
+    
+    if PS > DS:
+        win()
+        playagain()
+    else:
+        gameover()
+        playagain()
+
+def decision() -> None:
     """hit or stand decision logic"""
-    decision=input("hit or stand(H/S):").lower()
-    if decision=='h':
+    
+    DECISION = input("hit or stand(H/S):").lower()
+    
+    if DECISION == "h":
         hit()
-    elif decision=='s':
+    elif DECISION == "s":
         stand()
     else:
         print("wrong input")
         playagain()
+
 def playagain()->None:
-    global dealer_cards
-    global player_cards
-    global dealer_numbers
-    global player_numbers
-    global deck_copy
-    dealer_cards=['+---+\n|░░░|\n|░░░|\n|░░░|\n+---+']
-    player_cards=[]
-    dealer_numbers=[]
-    player_numbers=[]
-    deck_copy = deck.copy()
-    x=input("do you want to play again?")
+    DEALER_CARDS.clear()
+    PLAYER_CARDS.clear()
+    DECK_COPY = []
+    DECK_COPY = DECK.copy()
+    x=input("do you want to play again?(y)")
     if x == 'y':
         main()
     else:
         quit()
-def main()->None:#checked
+
+def win():
+    
+    print("")
+    print("X             X  XXX  XX    X")
+    print("XX     X     XX  XXX  XXX   X")
+    print(" XX   XXX   XX   XXX  X XX  X")
+    print("  XX XX XX XX    XXX  X  XX X")
+    print("   XXX   XXX     XXX  X   XXX")
+    print("    X     X      XXX  X    XX")
+    print("")
+
+def ace(x):
+    SUM = 0
+    for i in x:
+        if "A" in rank:
+            SUM = SUM + 1
+    return SUM
+
+
+def gameover():
+    
+    print("")
+    print("XXXXX  XXXX X   X XXX  XXXX X  X XXXX XXXX")
+    print("X      X  X XX XX X    X  X X  X X    X  X")
+    print("X  XXX XXXX X X X XX   X  X X  X XXX  XXX ")
+    print("X    X X  X X   X X    X  X  XX  X    X  X")
+    print("XXXXXX X  X X   X XXX  XXXX  XX  XXXX X  X")
+    print("")
+
+
+def main():
     time.sleep(2)
     clear_screen()
-    player_sum=0
     #first deal logic
     first_deal()
-    display_cards(dealer_cards)
-    display_cards(player_cards)
-    for i in player_numbers:
-        if i =='A':
-            i = 11
-            player_sum = player_sum + i
-        else:
-            player_sum = player_sum + int(i)
-    if not player_sum == 21:
-        if player_sum > 21:
-            print("you busted")
+    cards_print(DEALER_CARDS)
+    cards_print(PLAYER_CARDS)
+    
+    PS = player_sum()
+    if not PS == 21:
+        if PS > 21:
+            gameover()
             playagain()
-    elif player_sum == 21:
-        print("you win")
+    elif PS == 21:
+        win()
         playagain()
+    
     decision()
 
-main()
 
-#some issues that can be fixed:
-#1)Ace can be 11 and 1
-#2)global usage in playagain function
-#3)visual part of cards is a list which needs to be fixed
+main()

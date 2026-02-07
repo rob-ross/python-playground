@@ -3,75 +3,7 @@ import math
 import random
 
 
-def k_sum_brute_force(N: int, target:int, max_k:int):
-    if max_k <= 0:
-        raise ValueError("max_k must be positive")
-    if N < max_k:
-        raise ValueError("N must be greater than or equal to max_k")
-    if max_k > 4:
-        raise ValueError("max_k limited to 4 or less")
-    if max_k == 1:
-        return [(target,)]
-
 ResultList = list[ list[int] ]  #  typedef
-
-def two_sum(nums:list[int], target: int) -> ResultList:
-    """Return indices of the two numbers such that they add up to target_sum.
-    Implemented using two pointers
-    
-    Args:
-        nums (list[int]): Sorted list of integers.
-        target (int): Target sum.
-    
-    Returns:
-        tuple[int, int]: Indices of the two numbers that add up to target_sum.
-    """
-    left: int = 0
-    right: int = len(nums) - 1
-    result: ResultList = []
-    while left < right:
-        sum = nums[left] + nums[right]
-        if sum == target:
-            result.append( [left, right] )
-            left  += 1
-            right -= 1
-        elif  sum < target:
-            left += 1
-        else:
-            right -= 1
-    return result
-
-def three_sum(nums: list[int], target: int) -> ResultList:
-    """Find all unique triplets that sum to the target_sum."""
-    nums.sort()
-    result: ResultList = []
-    
-    for i in range(len(nums) - 2):
-        # Optimization: if this number is the same as the last one, skip it
-        # to avoid duplicate triplets in the result
-        if i > 0 and nums[i] == nums[i-1]:
-            continue
-        
-        # The new 'mini-target_sum' for our two-pointer search
-        two_sum_target = target - nums[i]
-        
-        # We only search the part of the list to the RIGHT of our current number
-        left = i + 1
-        right = len(nums) - 1
-        
-        while left < right:
-            current_sum = nums[left] + nums[right]
-            if current_sum == two_sum_target:
-                result.append( [i, left, right] )
-                
-                left += 1
-                right -= 1
-            elif current_sum < two_sum_target:
-                left += 1
-            else:
-                right -= 1
-    
-    return result
 
 k_sum_memo = {}
 two_sum_memo = {}
@@ -233,42 +165,6 @@ def verify_result(result: ResultList, nums: list[ int ] , target: int):
         if sum(values) != target:
             print(f"Verification failed: indices {t} =  {values} do not sum to {target}")
             
-            
-
-def t_1():
-    print(f"\nTesting k=2")
-    target_sum = 11
-    nums: list[ int ] = sorted( range(0, 101)) 
-    result = two_sum(nums, target_sum)
-    display_list = list(map(lambda t: tuple( nums[v] for v in t ), result))
-    display_list.sort()
-    print(f"two_sum: {len(display_list)=}, {display_list=}" )
-    
-    result = k_sum(nums, target_sum, 2, False)
-    display_list = list(map(lambda t: tuple( nums[v] for v in t ), result))
-    display_list.sort()
-    print(f"k_sum(2):{len(display_list)=}, {display_list=}" )
-    
-
-def t_3():
-    print(f"\nTesting k=3")    
-    # nums = list(range(1, 26))
-    # target_sum = 15
-    nums = list(range(1, 101))
-    target_sum = 85
-    k = 3
-    result = three_sum(nums, target_sum)
-    verify_result(result, nums, target_sum)
-    display_list = list(map(lambda t: tuple( nums[v] for v in t ), result))
-    display_list.sort()
-    print(f"three_sum: {len(display_list)=}, {display_list=}" )
-    
-    result = k_sum(nums, target_sum, k, find_one=False)
-    verify_result(result, nums, target_sum)
-    display_list = list(map(lambda t: tuple( nums[v] for v in t ), result))
-    display_list.sort()
-    print(f"k_sum(3):  {len(display_list)=}, {display_list=}" )    
-    
 
 def t_4():
     nums = list(range(1, 101))
@@ -428,17 +324,16 @@ def t_friendly_test():
      
 
 def main():
-    # t_1()
-    # t_3()
+    pass
     # t_4()
     # t_5()
-    t_6()
+    # t_6()
     # t_friendly_test()
     # t_mean_test()
     # t_meaner_test()
     # fiery_frumpy_fox_test()
     # t_super_increasing()
     # t_super_increasing_with_sprinkles()
-    
+        
 if __name__ == '__main__':
     main()
