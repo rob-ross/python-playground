@@ -11,20 +11,27 @@ class SignQualifier(Enum):
         if name == "signed":   return SignQualifier.SIGNED
         
         return SignQualifier.UNSIGNED
-        
+
+
+
     
 # unqualified types. In C, int and unsigned int are two distinct basic types.
 class BaseType(Enum):
+    BOOL = ("bool", "")
     CHAR = ("char", "hh")
     SHORT= ("short", "h")
     INT =  ("int", "")
     LONG =      ("long", "l")
     LONG_LONG = ("long long", "ll")
     
-    FLOAT =       ("float", "")
-    DOUBLE =      ("double", "")
-    LONG_DOUBLE = ("long double", "")
-    
+    FLOAT =       ("float", "f")
+    DOUBLE =      ("double", "f")
+    LONG_DOUBLE = ("long double", "Lf")
+    VOID        = ("void", "")
+
+    DEFAULT     = ("default", "")
+
+        
     def __init__(self, name: str, length_flag: str):
         super().__init__()
         self._name = name
@@ -35,14 +42,12 @@ class BaseType(Enum):
         return self._name
     
     def get_format_flag(self, type_: SignQualifier):
-        if self in (BaseType.FLOAT, BaseType.DOUBLE):
-            return "f"
-        if self == BaseType.LONG_DOUBLE:
-            return "Lf"
+        if self in (BaseType.FLOAT, BaseType.DOUBLE, BaseType.LONG_DOUBLE, BaseType.VOID, BaseType.DEFAULT):
+            return self._length_flag
         if type_ == SignQualifier.UNSIGNED:
             return self._length_flag+"u"
         
-        return self._length_flag+"i"
+        return self._length_flag+"d"
     
     # void, struct, enum, union are also basic types but not relevant here
     
@@ -53,54 +58,84 @@ class TypeQualifier(Enum):
     RESTRICT = "restrict",
     ATOMIC = "_Atomic"
 
-# SIGN_SPECIFIERS: "signed" is the default and implied when no other specifier is present.
-# char is the only type where all three ( char, signed char, unsigned char ) are regularly used.
-SIGN_SPECIFIERS = ["", "unsigned"]
+def conversion_specifier(base_type: BaseType, sign: SignQualifier, is_pointer:bool, pointer_qualifier: str):
+    if base_type == BaseType.DEFAULT:
+        return "%p"
+    return "%" + base_type.get_format_flag(sign) if not is_pointer else "%p"
 
-def generate_format_specifiers(macro_name: str) -> None:
-    macro_eol = "\\"
+def case_value_typename(base_type: BaseType, sign_qualifier: SignQualifier, is_pointer:bool, pointer_qualifier:str):
+    if base_type == BaseType.DEFAULT:
+        return "unknown"
+    return generate_type_name(base_type, sign_qualifier, is_pointer, pointer_qualifier)
+
+def generate_type_name(base_type: BaseType, sign_qualifier: SignQualifier, is_pointer:bool, pointer_qualifier:str):
+    sign_specifier = str(sign_qualifier.value)
+    if sign_specifier:
+        sign_specifier += " "
+    return f"{sign_specifier}{base_type.name}{pointer_qualifier}"
+    
+
+# char is the only type where all three ( char, signed char, unsigned char ) are regularly used.
+SIGNED_SET = {BaseType.CHAR}
+NO_UNSIGNED_SET = {BaseType.FLOAT, BaseType.DOUBLE, BaseType.LONG_DOUBLE, BaseType.VOID, BaseType.BOOL, BaseType.DEFAULT}
+POINTER_ONLY_SET = {BaseType.VOID}
+NO_POINTER_SET = {BaseType.DEFAULT}
+IGNORE_SET = {BaseType.DEFAULT}
+# SIGN_SPECIFIERS: "signed" is the default and implied when no other specifier is present.
+SIGN_SPECIFIERS = ["", "unsigned"]
+POINTER_QUALIFIERS = ["*", " const*"]
+
+def generate_format_specifiers2(macro_name: str, value_func, case_value_width: int) -> None:
+    macro_eol = "   \\"
     macro_start = f"#define {macro_name}(expr, ...) _Generic( (expr),"
     macro_end = ")"
     indent = " " * 4
-    last_item_enum = (len(FixedWidthIntType) - 1) * (len(SIGN_SPECIFIERS) - 1)
+    TYPE_NAME_WIDTH = 26
+    
     print(f"{macro_start} {macro_eol}")
-    # we'll handle the float types specially after the main loops
-    type_list: list[BaseType] = [BaseType.CHAR, BaseType.SHORT, BaseType.INT, BaseType.LONG, BaseType.LONG_LONG]
     int_type: BaseType
-    for type_index, int_type in enumerate(type_list):
-        for sign_index, ss in enumerate(SIGN_SPECIFIERS):
-            specifier = int_type.get_format_flag(SignQualifier.for_name(ss))
-            qualifier = "" if ss == "" else ss + " "
-            type_name = qualifier + int_type.name
-            # # we  must omit the comma from the last line
-            # comma = ", " if (type_index * sign_index) < last_item_enum else "  "
-            comma = ", "
-            specifier_comma = f"\"%{specifier}\"{comma}"
-            macro_line = f"{type_name:18}: {specifier_comma:8}"
+    
+    for base_type in BaseType:
+        if base_type in IGNORE_SET:
+            continue
+        for ss in SignQualifier:
+            if ss == SignQualifier.SIGNED and base_type not in SIGNED_SET:
+                continue
+            if ss == SignQualifier.UNSIGNED and base_type in NO_UNSIGNED_SET:
+                continue
             
-            print(f"{indent}{macro_line}{macro_eol}")
+            if base_type not in POINTER_ONLY_SET:
+                type_name = generate_type_name(base_type, ss, False, "")
+                case_value =  value_func(base_type, ss, False, "")
+                value_comma = f"\"{case_value}\","
+                macro_line = f"{type_name:{TYPE_NAME_WIDTH}}: {value_comma:{case_value_width}}"
+            
+                print(f"{indent}{macro_line}{macro_eol}")       
         
-        # special case for char, which gets an explict signed char entry as well
-        if int_type == BaseType.CHAR:
-            macro_line = f"signed char       : \"%hhi\", "
-            print(f"{indent}{macro_line}{macro_eol}")
-    
-    # floats are always signed
-    float_type: BaseType
-    float_list = [BaseType.FLOAT, BaseType.DOUBLE, BaseType.LONG_DOUBLE]
-    for i, float_type in enumerate(float_list):
-        comma = ", " if i < len(float_list) - 1 else "  "
-        flag = float_type.get_format_flag(SignQualifier.SIGNED)
-        flag_comma = f"\"%{flag}\"{comma}"
-        macro_line = f"{float_type.name:18}: {flag_comma:8}"
-        print(f"{indent}{macro_line}{macro_eol}")
-    
-    print(f"{macro_end}\n")
+            if base_type in NO_POINTER_SET:
+                continue
+                
+            for pointer_qual in POINTER_QUALIFIERS:
+                type_name = generate_type_name(base_type, ss, True, pointer_qual)
+                case_value =  value_func(base_type, ss, True, pointer_qual)
+                value_comma = f"\"{case_value}\","
+                macro_line = f"{type_name:{TYPE_NAME_WIDTH}}: {value_comma:{case_value_width}}"
+                print(f"{indent}{macro_line}{macro_eol}")
+                
+                
+                
+    type_name = "default"
+    case_value =  value_func(BaseType.DEFAULT, SignQualifier.UNQUAL, False, "")
+    value_comma = f"\"{case_value}\""
+    macro_line = f"{type_name:{TYPE_NAME_WIDTH}}: {value_comma:{case_value_width}}"
+    print(f"{indent}{macro_line}{macro_eol}")
+    print(f"{macro_end}\n") 
+
+
+
 
 
 SPECIFIER_INT_PREFIX = "PRI"
-
-
 class FixedWidthIntType(Enum):
     
     # see inttypes.h
@@ -149,7 +184,6 @@ class FixedWidthIntType(Enum):
     @property
     def type_name(self) -> str:
         return self._type_name
-        
 
 def generate_fixed_width_format_specifiers(macro_name: str) -> None:
     macro_eol = "\\"
@@ -180,32 +214,13 @@ def generate_fixed_width_format_specifiers(macro_name: str) -> None:
     
 
 def main():
-    generate_format_specifiers("PUNIT_FMT")
+    generate_format_specifiers2("CONVERSION_FMT", conversion_specifier, 20)
+    print()
+    generate_format_specifiers2("TYPE_STR", case_value_typename, 28)
+
     
 if __name__ == '__main__':
     main()    
-    
-        
-"""
-
-#define PUNIT_FMT(expr) _Generic( (expr), \
-    char              : "%hhd",      \
-    unsigned char     : "%hhu",      \
-    signed char       : "%hhd",      \
-    short             : "%hd",       \
-    unsigned short    : "%hu",       \
-    int               : "%d",        \
-    unsigned int      : "%u",        \
-    long              : "%ld",       \
-    unsigned long     : "%lu",       \
-    long long         : "%lld",      \
-    unsigned long long: "%llu",      \
-    float             : "%f",        \
-    double            : "%f",        \
-    long double       : "%Lf"        \
-)
-
-"""
         
         
 
