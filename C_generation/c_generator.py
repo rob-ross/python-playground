@@ -93,7 +93,6 @@ def generate_format_specifiers2(macro_name: str, value_func, case_value_width: i
     TYPE_NAME_WIDTH = 26
     
     print(f"{macro_start} {macro_eol}")
-    int_type: BaseType
     
     for base_type in BaseType:
         if base_type in IGNORE_SET:
@@ -131,6 +130,41 @@ def generate_format_specifiers2(macro_name: str, value_func, case_value_width: i
     print(f"{indent}{macro_line}{macro_eol}")
     print(f"{macro_end}\n") 
 
+
+def generate_PV_macro_tests():
+    type_var_width = 55
+    
+    for base_type in BaseType:
+        if base_type in IGNORE_SET:
+            continue
+        for ss in SignQualifier:
+            if ss == SignQualifier.SIGNED and base_type not in SIGNED_SET:
+                continue
+            if ss == SignQualifier.UNSIGNED and base_type in NO_UNSIGNED_SET:
+                continue
+            
+            scalar_var_name: str = ""
+            if base_type not in POINTER_ONLY_SET:
+                # declare a variable of the type and initialize it with a value. 
+                type_name = generate_type_name(base_type, ss, False, "")
+                scalar_var_name = type_name.replace(" ", "_") + "_v"
+                type_var = f"{type_name} {scalar_var_name}"
+                print(f"{type_var:{type_var_width}} = 42;")
+                print(f"PVL({scalar_var_name});")
+            
+            if base_type in NO_POINTER_SET:
+                continue
+            
+            for pointer_qual in POINTER_QUALIFIERS:
+                type_name = generate_type_name(base_type, ss, True, pointer_qual)
+                pointer_var_name = type_name.replace(" ", "_").replace("*", "") + "_ptr"
+                if not scalar_var_name:
+                    scalar_var_name = '"foo"'
+                type_var = f"{type_name} {pointer_var_name}"
+                print(f"{type_var:{type_var_width}} = &{scalar_var_name};")
+                print(f"PVL({pointer_var_name});")
+    
+    
 
 
 
@@ -214,10 +248,10 @@ def generate_fixed_width_format_specifiers(macro_name: str) -> None:
     
 
 def main():
-    generate_format_specifiers2("CONVERSION_FMT", conversion_specifier, 20)
-    print()
-    generate_format_specifiers2("TYPE_STR", case_value_typename, 28)
-
+    # generate_format_specifiers2("CONVERSION_FMT", conversion_specifier, 20)
+    # print()
+    # generate_format_specifiers2("TYPE_STR", case_value_typename, 28)
+    generate_PV_macro_tests()
     
 if __name__ == '__main__':
     main()    
