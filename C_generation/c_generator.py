@@ -1,9 +1,9 @@
 from enum import Enum
 
 class SignQualifier(Enum):
-    UNQUAL = ""
-    UNSIGNED = "unsigned"
-    SIGNED = "signed"
+    UNQUAL   = ("", "")
+    UNSIGNED = ("unsigned", "u")
+    SIGNED   = ("signed", "s")
     
     @classmethod
     def for_name(cls, name: str) -> "SignQualifier":
@@ -12,6 +12,17 @@ class SignQualifier(Enum):
         
         return SignQualifier.UNSIGNED
 
+    def __init__(self, name, prefix):
+        self._name = name
+        self._prefix = prefix
+        
+    @property
+    def name(self) -> str:
+        return self._name
+    
+    @property
+    def prefix(self) ->str:
+        return self._prefix
 
 
     
@@ -22,24 +33,31 @@ class BaseType(Enum):
     SHORT= ("short", "h")
     INT =  ("int", "")
     LONG =      ("long", "l")
-    LONG_LONG = ("long long", "ll")
+    LONG_LONG = ("long long", "ll", "llong")
     
     FLOAT =       ("float", "f")
     DOUBLE =      ("double", "f")
-    LONG_DOUBLE = ("long double", "Lf")
+    LONG_DOUBLE = ("long double", "Lf", "ldouble")
     VOID        = ("void", "")
 
     DEFAULT     = ("default", "")
 
         
-    def __init__(self, name: str, length_flag: str):
+    def __init__(self, name: str, length_flag: str, abbreviation=""):
         super().__init__()
         self._name = name
         self._length_flag = length_flag
+        self._abbreviation = abbreviation
         
     @property
     def name(self) -> str:
         return self._name
+    
+    @property
+    def abbrev(self) ->str:
+        if not self._abbreviation:
+            return self._name
+        return self._abbreviation
     
     def get_format_flag(self, type_: SignQualifier):
         if self in (BaseType.FLOAT, BaseType.DOUBLE, BaseType.LONG_DOUBLE, BaseType.VOID, BaseType.DEFAULT):
@@ -69,7 +87,7 @@ def case_value_typename(base_type: BaseType, sign_qualifier: SignQualifier, is_p
     return generate_type_name(base_type, sign_qualifier, is_pointer, pointer_qualifier)
 
 def generate_type_name(base_type: BaseType, sign_qualifier: SignQualifier, is_pointer:bool, pointer_qualifier:str):
-    sign_specifier = str(sign_qualifier.value)
+    sign_specifier = str(sign_qualifier.name)
     if sign_specifier:
         sign_specifier += " "
     return f"{sign_specifier}{base_type.name}{pointer_qualifier}"
@@ -248,10 +266,10 @@ def generate_fixed_width_format_specifiers(macro_name: str) -> None:
     
 
 def main():
-    # generate_format_specifiers2("CONVERSION_FMT", conversion_specifier, 20)
+     generate_format_specifiers2("CONVERSION_FMT", conversion_specifier, 20)
     # print()
     # generate_format_specifiers2("TYPE_STR", case_value_typename, 28)
-    generate_PV_macro_tests()
+    # generate_PV_macro_tests()
     
 if __name__ == '__main__':
     main()    
