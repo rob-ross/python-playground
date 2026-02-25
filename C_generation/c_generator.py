@@ -38,6 +38,11 @@ class BaseType(Enum):
     FLOAT =       ("float", "f")
     DOUBLE =      ("double", "f")
     LONG_DOUBLE = ("long double", "Lf", "ldouble")
+    
+    COMPLEX_FLOAT       = ("float _Complex", "f", "fcomplex")
+    COMPLEX_DOUBLE      = ("double _Complex", "f", "dcomplex")
+    COMPLEX_LONG_DOUBLE = ("long double _Complex", "LF", "ldcomplex")
+    
     VOID        = ("void", "")
 
     DEFAULT     = ("default", "")
@@ -98,7 +103,7 @@ SIGNED_SET = {BaseType.CHAR}
 NO_UNSIGNED_SET = {BaseType.FLOAT, BaseType.DOUBLE, BaseType.LONG_DOUBLE, BaseType.VOID, BaseType.BOOL, BaseType.DEFAULT}
 POINTER_ONLY_SET = {BaseType.VOID}
 NO_POINTER_SET = {BaseType.DEFAULT}
-IGNORE_SET = {BaseType.DEFAULT}
+IGNORE_SET = {BaseType.DEFAULT, BaseType.COMPLEX_FLOAT, BaseType.COMPLEX_DOUBLE, BaseType.COMPLEX_LONG_DOUBLE}
 # SIGN_SPECIFIERS: "signed" is the default and implied when no other specifier is present.
 SIGN_SPECIFIERS = ["", "unsigned"]
 POINTER_QUALIFIERS = ["*", " const*"]
