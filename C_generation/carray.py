@@ -6,6 +6,7 @@ from C_generation.c_generator import BaseType, IGNORE_SET, SignQualifier, SIGNED
         X(bool,                      _bool)        \
         X(bool*,                     _bool_ptr)    \
         X(bool const*,               _bool_cptr)   \
+        ...
 """
 
 def gen_carray_elem_types():
@@ -136,8 +137,9 @@ def gen_carray_types_h():
 
 def main():
     # gen_carray_types_h()
-    # gen_repr_macro("repr", "carray")
-    gen_carray_elem_types();
+    gen_repr_macro("repr", "carray")
+    print()
+    gen_carray_elem_types()
 
 if __name__ == '__main__':
     main()
