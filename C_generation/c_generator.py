@@ -100,7 +100,11 @@ def generate_type_name(base_type: BaseType, sign_qualifier: SignQualifier, is_po
 
 # char is the only type where all three ( char, signed char, unsigned char ) are regularly used.
 SIGNED_SET = {BaseType.CHAR}
-NO_UNSIGNED_SET = {BaseType.FLOAT, BaseType.DOUBLE, BaseType.LONG_DOUBLE, BaseType.VOID, BaseType.BOOL, BaseType.DEFAULT}
+NO_UNSIGNED_SET = {
+    BaseType.FLOAT, BaseType.DOUBLE, BaseType.LONG_DOUBLE, 
+    BaseType.COMPLEX_FLOAT, BaseType.COMPLEX_DOUBLE, BaseType.COMPLEX_LONG_DOUBLE, 
+    BaseType.VOID, BaseType.BOOL, BaseType.DEFAULT
+}
 POINTER_ONLY_SET = {BaseType.VOID}
 NO_POINTER_SET = {BaseType.DEFAULT}
 IGNORE_SET = {BaseType.DEFAULT, BaseType.COMPLEX_FLOAT, BaseType.COMPLEX_DOUBLE, BaseType.COMPLEX_LONG_DOUBLE}
