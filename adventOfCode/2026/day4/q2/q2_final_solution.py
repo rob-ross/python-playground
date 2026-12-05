@@ -1,4 +1,4 @@
-
+import time
 
 TRACE: bool = False
 total_iterations:int = 0
@@ -118,9 +118,17 @@ def prob2(file_name:str):
 
 def main():
     global TRACE
-    TRACE = True
+    # TRACE = True
+    start = time.perf_counter()
     prob2("barcodes.txt")
-
+    print(f"Elapsed: {time.perf_counter() - start:.3f} seconds")
+    """
+    DAY 4 PROBLEM 2
+    total_instructions=1965
+    successes=1, failures=0
+    total_iterations=309449084
+    Elapsed: 91.012 seconds
+    """
 
 if __name__ == '__main__':
     main()    
